@@ -2,11 +2,11 @@ wAx is a set of machine language tools for the Commodore VIC-20. wAx runs as a w
 
 wAx includes the following tools:
 
-* 6502 Disassembler
-* 6502 Assembler
-* Memory Dump
-* Hex Editor
-* Breakpoint Manager
+1. * 6502 Disassembler
+1. * 6502 Assembler
+1. * Memory Dump
+1. * Hex Editor
+1. * Breakpoint Manager
 
 Please see the Wiki page for each tool for specific instructions.
 
