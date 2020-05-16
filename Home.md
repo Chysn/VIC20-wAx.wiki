@@ -9,3 +9,15 @@ wAx includes the following tools:
 * Breakpoint Manager
 
 Please see the Wiki page for each tool for specific instructions.
+
+# Starting wAx
+
+Load wAx with
+
+**LOAD "WAX",8,1**
+
+When it is loaded, start wAx with
+
+**SYS 40960**
+
+_wAx is friendly to your BASIC programs. When you start wAx, it will fix the BASIC pointers that are usually corrupted with LOAD,8,1. You may feel free to load wAx with a BASIC program in memory, but you will need to start it._
