@@ -4,4 +4,6 @@ To disassemble instructions, enter
 
 where _addr_ is a valid 16-bit hexadecimal address.
 
-wAx will disassemble 16 lines of instructions starting at the specified address. If you hold down SHIFT during disassembly, the listing will continue until SHIFT is released. You may also use SHIFT LOCK to keep the disassembly going until SHIFT LOCK is disengaged.
+wAx will disassemble 16 lines of instructions starting at the specified address.
+
+If you hold down SHIFT during disassembly, the listing will continue until SHIFT is released. You may also use SHIFT LOCK to keep the disassembly going until SHIFT LOCK is disengaged.
