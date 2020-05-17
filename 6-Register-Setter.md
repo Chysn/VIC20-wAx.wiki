@@ -12,8 +12,8 @@ These values will be pulled by the next SYS command.
 
 Note that you can set the registers by cursoring up to the BRK display:
 
-`BRK`
- `Y: X: A: P: S: PC::`
-`;12 34 56 78 71 1808`
+`BRK
+ Y: X: A: P: S: PC::
+;12 34 56 78 71 1808`
 
 The Y,X,A, and P will be set. The stack pointer and program counter will be ignored.
