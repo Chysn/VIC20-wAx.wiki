@@ -2,7 +2,7 @@ wAx can be configured to trap BRK instructions and display information at the ti
 
 # Trapping BRK Instructions
 
-When it is first started, wAx sets the BRK interrupt so that it can trap BRK instructions and show the Register Display.
+When wAx is first started, it sets the BRK interrupt so that it can trap BRK instructions and show the Register Display.
 
 To reset the VIC-20's default BRK behavior, press STOP/RESTORE.
 
