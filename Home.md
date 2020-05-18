@@ -7,7 +7,8 @@ wAx includes the following tools:
 1. Memory Dump
 1. Hex Editor
 1. Breakpoint Manager
-1. Register Setter
+1. Register Editor
+1. Subroutine Execute
 
 Please see the Wiki page for each tool for specific instructions.
 
