@@ -2,7 +2,7 @@ To set a breakpoint, use
 
 **![addr]**
 
-where _addr_ is a valid 16-bit hexadecimal address. This will set a breakpoint for the specified address. When you enter a breakpoint, wAx will show you the instruction at the specified breakpoint.
+where _addr_ is a valid 16-bit hexadecimal address. This will set a breakpoint for the specified address. When you enter a breakpoint, wAx will show you the instruction at the specified breakpoint. If the instruction is printed in reverse text, then the breakpoint was successfully set. If the instruction is shown in regular text, then the breakpoint could not be set (either the specified address is already a BRK instruction, or you attempted to set a breakpoint in ROM, which can't be done).
 
 If the breakpoint is encountered during disassembly, it will be shown in reverse text.
 
