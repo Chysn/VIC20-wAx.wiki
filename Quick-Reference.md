@@ -1,6 +1,7 @@
 # Starting wAx
 
 LOAD "WAX",8,1
+
 SYS 40960
 
 # Commands
