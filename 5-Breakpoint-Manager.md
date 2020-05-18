@@ -6,11 +6,11 @@ where _addr_ is a valid 16-bit hexadecimal address. This will set the breakpoint
 
 If your breakpoint is shown during disassembly, it will be in reverse text to remind you where the breakpoint is.
 
-When the program encounters a BRK during execution, if the break handling system is enabled, wAx will handle the break by showing the register and program counter display. The breakpoint will be cleared (that is, a breakpoint is a one-time-use entity).
+When the program encounters a BRK during execution, if the BRK trapping system is enabled, wAx will handle the break by showing the register and program counter display. The breakpoint will be cleared (that is, a breakpoint is a one-time-use entity).
 
-To disable the break handling system, press STOP/RESTORE. This will turn off breakpoint handling, but will not clear your breakpoint. If BRK is encountered with the breakpoint handling system off, the BRK will be handled by whatever BRK routine is set in the BRK vector ($0316/$0317), usually the hardware default $FED2. In this case, your breakpoint will remain in place.
+To disable the BRK trapping system, press STOP/RESTORE. This will turn off breakpoint trapping, but will not clear your breakpoint. If BRK is encountered with the breakpoint trapping system off, the BRK will be handled by whatever BRK routine is set in the BRK vector ($0316/$0317), usually the hardware default $FED2. In this case, your breakpoint will remain in place.
 
-Entering **!** on a line by itself clears the breakpoint (and restores the original breakpoint byte), but resets the BRK vector to wAx's breakpoint handler.
+Entering **!** on a line by itself clears the breakpoint (and restores the original breakpoint byte), but enables BRK trapping.
 
 **Note**: Successfully updating memory with the Assembler or Hex Editor will clear the breakpoint.
 
