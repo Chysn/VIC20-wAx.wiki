@@ -11,10 +11,10 @@ SYS 40960
 * _&addr_ Memory dump from address
 * _:addr nn [nn] [nn] [nn]_ Edit memory at address
 * _!addr_ Set breakpoint at address
-* _!_ Clear breakpoint, enable BRK trap
+* _!_ Clear breakpoint, enable BRK trapping
 * _;yr [xr] [ac] [pr]_ Set registers
-* _<-addr_ Execute subroutine at address, enable BRK trap, BRK after subroutine
+* _<-addr_ Execute subroutine at address, enable BRK trapping, BRK after subroutine
 * _<-_ Show register display
-* _STOP/RESTORE_ Disable BRK handler
+* _STOP/RESTORE_ Disable BRK trapping
 
 **Note:** <- means the left-pointing arrow on the VIC-20's keyboard, the one in the upper left-hand corner.
