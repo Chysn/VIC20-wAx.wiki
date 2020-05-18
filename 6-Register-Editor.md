@@ -1,11 +1,11 @@
 Registers for the next SYS may be set with
 
-**;yy xx aa pr**
+**;yr xr ac pr**
 
 where:
-_yy_ is the Y Register as a valid hexadecimal byte
-_xx_ is the C Register as a valid hexadecimal byte
-_aa_ is the Accumulator as a valid hexadecimal byte
+_yr_ is the Y Register as a valid hexadecimal byte
+_xr_ is the C Register as a valid hexadecimal byte
+_ac_ is the Accumulator as a valid hexadecimal byte
 _pr_ is the Processor Status Register as a valid hexadecimal byte
 
 These values will be pulled by the next SYS command.
