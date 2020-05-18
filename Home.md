@@ -23,3 +23,7 @@ When it is loaded, start wAx with
 **SYS 40960**
 
 _wAx is friendly to your BASIC programs. When you start wAx, it will fix the BASIC pointers that are usually corrupted with LOAD,8,1. You may feel free to load wAx with a BASIC program in memory, but you will need to start it._
+
+# wAx's Mission
+
+wAx is designed to be a debugging aid, when used in conjunction with a cross-assembler, rather than a development environment. It facilitates unit testing via BASIC scripts (for creating ad hoc patches, setting registers and memory, launching subroutine tests). For the most part, I left out tasks that could easily be done with BASIC, like file management. While you can use it to develop small programs, its feature set is geared toward testing.
