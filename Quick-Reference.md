@@ -11,9 +11,9 @@ SYS 40960
 * _&addr_ Memory dump from address
 * _:addr nn [nn] [nn] [nn]_ Edit memory at address
 * _!addr_ Set breakpoint at address
-* _!_ Clear breakpoint, enable BRK handler
+* _!_ Clear breakpoint, enable BRK trap
 * _;yr [xr] [ac] [pr]_ Set registers
-* _<-addr_ Execute subroutine at address, enable BRK handler, BRK after subroutine
+* _<-addr_ Execute subroutine at address, enable BRK trap, BRK after subroutine
 * _<-_ Show register display
 * _STOP/RESTORE_ Disable BRK handler
 
