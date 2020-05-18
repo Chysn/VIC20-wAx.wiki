@@ -13,3 +13,5 @@ To disable the break handling system, press STOP/RESTORE. This will turn off bre
 Entering **!** on a line by itself clears the breakpoint (and restores the original breakpoint byte), but resets the BRK vector to wAx's breakpoint handler.
 
 **Note**: Successfully updating memory with the Assembler or Hex Editor will clear the breakpoint.
+
+**Note**: If you use BASIC to save a section of memory, make sure to clear the breakpoint first, or your saved code will include a BRK instruction at the breakpoint. You can clear the breakpoint quickly by entering **!** on a line by itself.
