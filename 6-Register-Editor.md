@@ -1,6 +1,6 @@
 Registers for the next SYS may be set with
 
-**;yr xr ac pr**
+**;yr [xr] [ac] [pr]**
 
 where:
 _yr_ is the Y Register as a valid hexadecimal byte
