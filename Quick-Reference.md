@@ -13,7 +13,7 @@ SYS 40960
 * _!addr_ Set breakpoint at address
 * _!_ Clear breakpoint, enable BRK trapping
 * _;yr [xr] [ac] [pr]_ Set registers
-* _<-addr_ Execute subroutine at address, enable BRK trapping, BRK after subroutine
+* _<-addr_ Enable BRK trapping, execute subroutine at address, BRK after subroutine
 * _<-_ Show register display
 * _STOP/RESTORE_ Disable BRK trapping
 
