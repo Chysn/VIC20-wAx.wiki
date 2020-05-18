@@ -16,3 +16,5 @@ SYS 40960
 * _<-addr_ Execute subroutine at address, enable BRK handler, BRK after subroutine
 * _<-_ Show register display
 * _STOP/RESTORE_ Disable BRK handler
+
+**Note:** <- means the left-pointing arrow on the VIC-20's keyboard, the one in the upper left-hand corner.
