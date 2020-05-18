@@ -26,4 +26,4 @@ _wAx is friendly to your BASIC programs. When you start wAx, it will fix the BAS
 
 # wAx's Mission
 
-wAx is designed to be a debugging aid, when used in conjunction with a cross-assembler, rather than a development environment. It facilitates unit testing via BASIC scripts (for creating ad hoc patches, setting registers and memory, launching subroutine tests). For the most part, I left out tasks that could easily be done with BASIC, like file management. While you can use it to develop small programs, its feature set is geared toward testing.
+wAx is designed to be a debugging aid, when used in conjunction with a cross-assembler, rather than a development environment. It facilitates unit testing via BASIC scripts (for creating ad hoc patches, setting registers and memory, launching subroutine tests). For the most part, I left out tasks that could easily be done with BASIC, like file management. While you can use it to develop small programs, its feature set is geared toward testing of programs developed elsewhere.
