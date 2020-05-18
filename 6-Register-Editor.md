@@ -8,7 +8,7 @@ _xr_ is the C Register as a valid hexadecimal byte
 _ac_ is the Accumulator as a valid hexadecimal byte
 _pr_ is the Processor Status Register as a valid hexadecimal byte
 
-These values will be pulled by the next SYS command.
+When you edit these values, you're not editing the registers directly, but setting the "saved register" locations that BASIC reads and uses to set registers during the execution of the SYS command. The wAx left-arrow command (Subroutine Execution) uses the BASIC SYS command, so it will use these values, as well.
 
 Note that you can set the registers by cursoring up to the BRK display:
 
