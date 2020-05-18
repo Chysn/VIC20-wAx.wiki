@@ -1,6 +1,7 @@
 To execute a subroutine, first set your memory conditions with the Hex Editor, and your register conditions with the Register Editor, then execute the subroutine with
 
-**<-addr** _Here, <- means the left-pointing arrow on the VIC-20's keyboard_
+**<-addr** 
+_Here, <- means the left-pointing arrow on the VIC-20's keyboard_
 
 where **addr** is a valid 16-bit hexadecimal address.
 
