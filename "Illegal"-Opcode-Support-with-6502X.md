@@ -36,21 +36,21 @@ The following opcodes are supported by the 6502X table extension. Don't ask me w
 * $db: DCP absolute,y
 * $c3: DCP (indirect,x)
 * $d3: DCP (indirect),y
-## NOP
-* $04: NOP zero page
-* $14: NOP zero page,x
-* $34: NOP zero page,x
-* $44: NOP zero page
-* $54: NOP zero page,x
-* $64: NOP zero page
-* $74: NOP zero page,x
-* $80: NOP immediate
-* $82: NOP immediate
-* $89: NOP immediate
-* $c2: NOP immediate
-* $d4: NOP zero page,x
-* $e2: NOP immediate
-* $f4: NOP zero page,x
+## DOP
+* $04: DOP zero page
+* $14: DOP zero page,x
+* $34: DOP zero page,x
+* $44: DOP zero page
+* $54: DOP zero page,x
+* $64: DOP zero page
+* $74: DOP zero page,x
+* $80: DOP immediate
+* $82: DOP immediate
+* $89: DOP immediate
+* $c2: DOP immediate
+* $d4: DOP zero page,x
+* $e2: DOP immediate
+* $f4: DOP zero page,x
 ## ISB
 * $e7: ISB zero page
 * $f7: ISB zero page,x
@@ -113,14 +113,14 @@ The following opcodes are supported by the 6502X table extension. Don't ask me w
 * $9e: SHX absolute,y
 ## SHY
 * $9c: SHY absolute,x
-## NOP
-* $0c: NOP absolute
-* $1c: NOP absolute,x
-* $3c: NOP absolute,x
-* $5c: NOP absolute,x
-* $7c: NOP absolute,x
-* $dc: NOP absolute,x
-* $fc: NOP absolute,x
+## TOP
+* $0c: TOP absolute
+* $1c: TOP absolute,x
+* $3c: TOP absolute,x
+* $5c: TOP absolute,x
+* $7c: TOP absolute,x
+* $dc: TOP absolute,x
+* $fc: TOP absolute,x
 ## ANE
 * $8b: ANE immediate
 ## SHS
