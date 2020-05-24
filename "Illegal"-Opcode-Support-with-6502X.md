@@ -125,5 +125,5 @@ The following opcodes are supported by the 6502X table extension. Don't ask me w
 * $8b: ANE immediate
 ## SHS
 * $9b: SHS absolute,y
-## HLT
-* $02: HLT implied
+## JAM (also supported: HLT)
+* $02: JAM implied
