@@ -4,8 +4,8 @@ By default, wAx supports only the 56 original 6502 instructions. The 6502X table
 
 Make sure that the base wAx file is loaded first. And then:
 
-LOAD "6502X",8,1;
-SYS40960
+**LOAD "6502X",8,1;**
+**SYS40960**
 
 # Supported Opcodes
 
