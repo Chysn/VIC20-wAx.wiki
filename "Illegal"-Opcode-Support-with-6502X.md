@@ -9,97 +9,121 @@ SYS40960
 
 The following opcodes are supported by the 6502X table extension. Don't ask me what they do; they're documented elsewhere. See, for example, https://csdb.dk/release/?id=185341
 
-* $0b ANC #arg
-* $2b ANC #arg
-* $87 SAX arg
-* $97 SAX arg,Y
-* $83 SAX (arg,X)
-* $8f SAX arg
-* $6b ARR #arg
-* $4b ASR #arg
-* $ab LXA #arg
-* $9f SHA arg,Y
-* $93 SHA arg
-* $cb SBX #arg
-* $c7 DCP arg
-* $d7 DCP arg,X
-* $cf DCP arg
-* $df DCP arg,X
-* $db DCP arg,Y
-* $c3 DCP (arg,X)
-* $d3 DCP (arg),Y
-* $04 NOP arg
-* $14 NOP arg,X
-* $34 NOP arg,X
-* $44 NOP arg
-* $54 NOP arg,X
-* $64 NOP arg
-* $74 NOP arg,X
-* $80 NOP #arg
-* $82 NOP #arg
-* $89 NOP #arg
-* $c2 NOP #arg
-* $d4 NOP arg,X
-* $e2 NOP #arg
-* $f4 NOP arg,X
-* $e7 ISC arg
-* $f7 ISC arg,X
-* $ef ISC arg
-* $ff ISC arg,X
-* $fb ISC arg,Y
-* $e3 ISC (arg,X)
-* $f3 ISC (arg),Y
-* $bb LAE arg,Y
-* $a7 LAX arg
-* $b7 LAX arg,Y
-* $af LAX arg
-* $bf LAX arg,Y
-* $a3 LAX (arg,X)
-* $b3 LAX (arg),Y
-* $1a NOP
-* $3a NOP
-* $5a NOP
-* $7a NOP
-* $da NOP
-* $fa NOP
-* $27 RLA arg
-* $37 RLA arg,X
-* $2f RLA arg
-* $3f RLA arg,X
-* $3b RLA arg,Y
-* $23 RLA (arg,X)
-* $33 RLA (arg),Y
-* $67 RRA arg
-* $77 RRA arg,X
-* $6f RRA arg
-* $7f RRA arg,X
-* $7b RRA arg,Y
-* $63 RRA (arg,X)
-* $73 RRA (arg),Y
-* $eb SBC #byte
-* $07 SLO arg
-* $17 SLO arg,X
-* $0f SLO arg
-* $1f SLO arg,X
-* $1b SLO arg,Y
-* $03 SLO (arg,X)
-* $13 SLO (arg),Y
-* $47 SRE arg
-* $57 SRE arg,X
-* $4f SRE arg
-* $5f SRE arg,X
-* $5b SRE arg,Y
-* $43 SRE (arg,X)
-* $53 SRE (arg),Y
-* $9e SHX arg,Y
-* $9c SHY arg,X
-* $0c NOP arg
-* $1c NOP arg,X
-* $3c NOP arg,X
-* $5c NOP arg,X
-* $7c NOP arg,X
-* $dc NOP arg,X
-* $fc NOP arg,X
-* $8b ANE #arg
-* $9b SHS arg,Y
-* $02 HLT
+## ANC
+* $0b: ANC immediate
+* $2b: ANC immediate
+## SAX
+* $87: SAX zero page
+* $97: SAX zero page,y
+* $83: SAX (indirect,x)
+* $8f: SAX absolute
+## ARR
+* $6b: ARR immediate
+## ASR
+* $4b: ASR immediate
+## LXA
+* $ab: LXA immediate
+## SHA
+* $9f: SHA absolute,y
+* $93: SHA (indirect),y
+## SBX
+* $cb: SBX immediate
+## DCP
+* $c7: DCP zero page
+* $d7: DCP zero page,x
+* $cf: DCP absolute
+* $df: DCP absolute,x
+* $db: DCP absolute,y
+* $c3: DCP (indirect,x)
+* $d3: DCP (indirect),y
+## NOP
+* $04: NOP zero page
+* $14: NOP zero page,x
+* $34: NOP zero page,x
+* $44: NOP zero page
+* $54: NOP zero page,x
+* $64: NOP zero page
+* $74: NOP zero page,x
+* $80: NOP immediate
+* $82: NOP immediate
+* $89: NOP immediate
+* $c2: NOP immediate
+* $d4: NOP zero page,x
+* $e2: NOP immediate
+* $f4: NOP zero page,x
+## ISB
+* $e7: ISB zero page
+* $f7: ISB zero page,x
+* $ef: ISB absolute
+* $ff: ISB absolute,x
+* $fb: ISB absolute,y
+* $e3: ISB (indirect,x)
+* $f3: ISB (indirect),y
+## LAE
+* $bb: LAE absolute,y
+## LAX
+* $a7: LAX zero page
+* $b7: LAX zero page,y
+* $af: LAX absolute
+* $bf: LAX absolute,y
+* $a3: LAX (indirect,x)
+* $b3: LAX (indirect),y
+## NOP
+* $1a: NOP implied
+* $3a: NOP implied
+* $5a: NOP implied
+* $7a: NOP implied
+* $da: NOP implied
+* $fa: NOP implied
+## RLA
+* $27: RLA zero page
+* $37: RLA zero page,x
+* $2f: RLA absolute
+* $3f: RLA absolute,x
+* $3b: RLA absolute,y
+* $23: RLA (indirect,x)
+* $33: RLA (indirect),y
+## RRA
+* $67: RRA zero page
+* $77: RRA zero page,x
+* $6f: RRA absolute
+* $7f: RRA absolute,x
+* $7b: RRA absolute,y
+* $63: RRA (indirect,x)
+* $73: RRA (indirect),y
+## SBC
+* $eb: SBC immediate
+## SLO
+* $07: SLO zero page
+* $17: SLO zero page,x
+* $0f: SLO absolute
+* $1f: SLO absolute,x
+* $1b: SLO absolute,y
+* $03: SLO (indirect,x)
+* $13: SLO (indirect),y
+## SRE
+* $47: SRE zero page
+* $57: SRE zero page,x
+* $4f: SRE absolute
+* $5f: SRE absolute,x
+* $5b: SRE absolute,y
+* $43: SRE (indirect,x)
+* $53: SRE (indirect),y
+## SHX
+* $9e: SHX absolute,y
+## SHY
+* $9c: SHY absolute,x
+## NOP
+* $0c: NOP absolute
+* $1c: NOP absolute,x
+* $3c: NOP absolute,x
+* $5c: NOP absolute,x
+* $7c: NOP absolute,x
+* $dc: NOP absolute,x
+* $fc: NOP absolute,x
+## ANE
+* $8b: ANE immediate
+## SHS
+* $9b: SHS absolute,y
+## HLT
+* $02: HLT implied
