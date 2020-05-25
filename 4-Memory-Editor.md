@@ -1,3 +1,5 @@
+wAx offers two kinds of memory editors: A hex editor that can update up to four values per line, or a text editor that can update up to sixteen characters per line.
+
 ## Hex Editor
 
 To edit memory locations as hexadecimal values, use
