@@ -1,4 +1,4 @@
-wAx is a set of machine language tools for the Commodore VIC-20. wAx runs as a wedge in the BASIC environment. This means that wAx's commands, including assembly, can be executed from BASIC's direct mode, or within BASIC programs.
+wAx is a set of machine language monitor for the Commodore VIC-20. wAx runs as a wedge in the BASIC environment. This means that wAx's commands, including assembly, can be executed from BASIC's direct mode, or within BASIC programs.
 
 wAx includes the following tools:
 
