@@ -17,24 +17,24 @@ You can simply re-load and re-start wAx; or you may do
 The following opcodes are supported by the 6502X table extension. Don't ask me what they do; they're documented elsewhere. See, for example, https://csdb.dk/release/?id=185341
 
 ## ANC
-* $0b: ANC immediate
-* $2b: ANC immediate
+* $0b: ANC #immediate
+* $2b: ANC #immediate
 ## SAX
 * $87: SAX zero page
 * $97: SAX zero page,y
 * $83: SAX (indirect,x)
 * $8f: SAX absolute
 ## ARR
-* $6b: ARR immediate
+* $6b: ARR #immediate
 ## ASR
-* $4b: ASR immediate
+* $4b: ASR #immediate
 ## LXA
-* $ab: LXA immediate
+* $ab: LXA #immediate
 ## SHA
 * $9f: SHA absolute,y
 * $93: SHA (indirect),y
 ## SBX
-* $cb: SBX immediate
+* $cb: SBX #immediate
 ## DCP
 * $c7: DCP zero page
 * $d7: DCP zero page,x
@@ -51,12 +51,12 @@ The following opcodes are supported by the 6502X table extension. Don't ask me w
 * $54: DOP zero page,x
 * $64: DOP zero page
 * $74: DOP zero page,x
-* $80: DOP immediate
-* $82: DOP immediate
-* $89: DOP immediate
-* $c2: DOP immediate
+* $80: DOP #immediate
+* $82: DOP #immediate
+* $89: DOP #immediate
+* $c2: DOP #immediate
 * $d4: DOP zero page,x
-* $e2: DOP immediate
+* $e2: DOP #immediate
 * $f4: DOP zero page,x
 ## ISB
 * $e7: ISB zero page
@@ -76,12 +76,12 @@ The following opcodes are supported by the 6502X table extension. Don't ask me w
 * $a3: LAX (indirect,x)
 * $b3: LAX (indirect),y
 ## NOP
-* $1a: NOP implied
-* $3a: NOP implied
-* $5a: NOP implied
-* $7a: NOP implied
-* $da: NOP implied
-* $fa: NOP implied
+* $1a: NOP 
+* $3a: NOP 
+* $5a: NOP 
+* $7a: NOP 
+* $da: NOP 
+* $fa: NOP 
 ## RLA
 * $27: RLA zero page
 * $37: RLA zero page,x
@@ -99,7 +99,7 @@ The following opcodes are supported by the 6502X table extension. Don't ask me w
 * $63: RRA (indirect,x)
 * $73: RRA (indirect),y
 ## SBC
-* $eb: SBC immediate
+* $eb: SBC #immediate
 ## SLO
 * $07: SLO zero page
 * $17: SLO zero page,x
@@ -129,8 +129,8 @@ The following opcodes are supported by the 6502X table extension. Don't ask me w
 * $dc: TOP absolute,x
 * $fc: TOP absolute,x
 ## ANE
-* $8b: ANE immediate
+* $8b: ANE #immediate
 ## SHS
 * $9b: SHS absolute,y
 ## JAM (also supported: HLT)
-* $02: JAM implied
+* $02: JAM 
