@@ -6,7 +6,11 @@ where addr is a valid 16-bit hexadecimal address, mne is a 6502 mnemonic, and op
 
 wAx will search for the instruction, starting at the specified address. Each match will be displayed on the screen.
 
+## Search Range
+
 The range of the search is about 4K. You may stop the search early by pressing the STOP key. You may extend the search by engaging Shift Lock. Disengage Shift Lock to return to the normal search range.
+
+## More Info
 
 Note that your breakpoint will not appear in search results.
 
