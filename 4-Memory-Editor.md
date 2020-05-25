@@ -12,6 +12,8 @@ wAx will update the memory at the specified address. If the values were updated 
 
 ## Text Editor
 
+https://youtu.be/-_hOUeXsGiE
+
 To edit memory locations as a string, use
 
 **:addr "string"**
