@@ -1,3 +1,5 @@
+https://youtu.be/DYRWQkK7uWc
+
 By default, wAx supports only the 56 original 6502 instructions. The 6502X table extension supports "illegal" opcodes for the 6502.
 
 # Loading 6502X
