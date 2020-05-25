@@ -12,7 +12,7 @@ You can simply re-load and re-start wAx; or you may do
 
 **POKE 43006,242:POKE 43007,0**
 
-# Supported Opcodes
+# 6502X Supported Instructions
 
 The following opcodes are supported by the 6502X table extension. Don't ask me what they do; they're documented elsewhere. See, for example, https://csdb.dk/release/?id=185341
 
