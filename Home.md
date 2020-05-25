@@ -10,7 +10,6 @@ wAx includes the following tools:
 1. Subroutine Execution
 1. Breakpoint Manager
 1. Assertion Tester
-1. Code Search
 
 Please see the Wiki page for each tool for specific instructions.
 
