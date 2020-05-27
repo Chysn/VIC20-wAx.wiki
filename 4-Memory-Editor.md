@@ -20,8 +20,6 @@ To edit memory locations as a string, use
 
 **:addr "string"**
 
-Where _addr_ is a valid 16-bit hexadecimal address, and _string_ is a PETSCII string, between double quotes.
-
-In direct mode, the string may be up to 16 characters in length. Within a BASIC program, the string may occupy an entire line, limited only by the logical line length.
+Where _addr_ is a valid 16-bit hexadecimal address, and _string_ is a PETSCII string up to sixteen characters in length, between double quotes.
 
 wAx will update the memory at the specified address. If the string was updated in direct mode, wAx will provide a prompt for the next address after the end of the string. You may enter additional values, or press RETURN. At each prompt, you may choose Hex Editor or Text Editor.
