@@ -26,3 +26,5 @@ SYS saves the post-execution register and processor status values to locations 7
 **<-** enables wAx's BRK trapping, while SYS has no impact on the state of the BRK trapping system.
 
 If you're generating unit tests with wAx in BASIC, you'll want to use SYS. If you want to immediately see the register and memory results of a subroutine, you may want to use **<-**.
+
+SYS takes a decimal or variable address, while **<-** takes a hexadecimal address literal.
