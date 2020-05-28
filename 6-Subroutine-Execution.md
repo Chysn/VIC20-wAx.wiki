@@ -27,4 +27,4 @@ SYS saves the post-execution register and processor status values to locations 7
 
 If you're generating unit tests with wAx in BASIC, you'll want to use SYS. If you want to immediately see the register and memory results of a subroutine, you may want to use **<-**.
 
-SYS takes a decimal or variable address, while **<-** takes a hexadecimal address literal.
+SYS takes a decimal literal or variable address, while **<-** takes a hexadecimal address literal.
