@@ -17,7 +17,7 @@ To view and/or edit registers before executing a subroutine, enter the left arro
 
 Subroutine Execution is designed to behave like you added a breakpoint to the RTS of a subroutine, without having to explicitly set the breakpoint. SYS behaves like SYS.
 
-SYS provides a more graceful exit, while Subroutine Execution provides information on return from the Register display.
+SYS allows a graceful exit, while Subroutine Execution stops with a BRK and provides information on return from the Register display.
 
 Subroutine Execution forces a BASIC program to stop, while SYS allows a BASIC program to keep going.
 
