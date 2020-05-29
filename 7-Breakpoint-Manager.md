@@ -22,10 +22,10 @@ where _addr_ is a valid 16-bit hexadecimal address. Entering **!** on a line by 
 
 ## Disable Breakpoint Trapping
 
-To disable the BRK trapping system, press STOP/RESTORE. This will turn off breakpoint trapping, but will not clear your breakpoint. If BRK is encountered with the breakpoint trapping system off, the BRK will be handled by whatever BRK routine is set in the BRK vector ($0316/$0317), usually the hardware default $FED2. In this case, your breakpoint will remain in place.
+To disable the BRK trapping system, press STOP/RESTORE. This will turn off breakpoint trapping, but will not clear your breakpoint. If BRK is encountered with the breakpoint trapping system off, the BRK will be handled by whatever BRK routine is set in the BRK vector ($0316/$0317), usually the hardware default $FED2.
 
 ## Additional Information
 
 **Note**: Successfully updating memory with the Assembler or Hex Editor will clear the breakpoint.
 
-**Note**: If you save a section of memory, make sure to clear the breakpoint first, or your saved code will include a BRK instruction at the breakpoint. You can clear the breakpoint quickly by entering **!** on a line by itself.
+**Note**: Using the Memory Save tool will clear the breakpoint.
