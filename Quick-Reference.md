@@ -17,7 +17,7 @@ SYS 40960
 * _<-addr_ Enable BRK trapping, execute subroutine at address, BRK after subroutine
 * _<-_ Show register display
 * _=addr nn [nn] [nn] [nn]_ Test memory at address, error if mismatch
-* _!end then _>start name_ Save memory in range to disk
+* _!end_ then _>start name_ Save memory in range to disk
 * _STOP/RESTORE_ Disable BRK trapping
 
 **Note:** <- means the left-pointing arrow on the VIC-20's keyboard, the one in the upper left-hand corner.
