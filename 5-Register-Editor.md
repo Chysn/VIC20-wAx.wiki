@@ -5,9 +5,13 @@ Registers for the next SYS may be set with
 **;yr xr [ac] [pr]**
 
 where:
+
 _yr_ is the Y Register as a valid hexadecimal byte
+
 _xr_ is the C Register as a valid hexadecimal byte
+
 _ac_ is the Accumulator as a valid hexadecimal byte
+
 _pr_ is the Processor Status Register as a valid hexadecimal byte
 
 Note that you can set the registers for the next SYS by cursoring up to the BRK display:
