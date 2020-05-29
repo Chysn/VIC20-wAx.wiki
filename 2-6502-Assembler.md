@@ -14,11 +14,11 @@ https://youtu.be/LDU9IEIbsYM
 
 In cases where the target of a relative branch instruction (BEQ, BNE, BCC, etc.) in currently unknown, you may enter an asterisk (*) as the operand of a branch instruction, like
 
-**@1200 BCC ***
+@1200 BCC *
 
 Later in your code, you may resolve this instruction's offset to the current address with an asterisk after the address:
 
-**@122f ***
+@122f *
 
 If you're in direct mode, the prompt will remain at the same address, but the relative branch instruction's operand will be updated.
 
