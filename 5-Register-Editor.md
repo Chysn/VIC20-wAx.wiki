@@ -14,7 +14,7 @@ _ac_ is the Accumulator as a valid hexadecimal byte
 
 _pr_ is the Processor Status Register as a valid hexadecimal byte
 
-Note that you can set the registers for the next SYS by cursoring up to the BRK display:
+Note that you can set the registers for the next SYS or Subroutine Execution (<-) by cursoring up to the BRK display:
 
 **`BRK`<br/>**
 **` Y: X: A: P: S: PC::`<br/>**
