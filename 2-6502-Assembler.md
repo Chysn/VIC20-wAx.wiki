@@ -10,7 +10,7 @@ wAx will assemble the instruction at the specified address. If the instruction w
 
 ## .byte Entry
 
-To add specific bytes from the Assembler, enter
+To add specific bytes using the Assembler, enter
 
 **@addr .nn [nn] [nn] [nn]**
 
