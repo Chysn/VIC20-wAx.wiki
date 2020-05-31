@@ -8,14 +8,6 @@ where _addr_ is a valid 16-bit hexadecimal address, _mne_ is a 6502 mnemonic, an
 
 wAx will assemble the instruction at the specified address. If the instruction was entered in direct mode, wAx will provide a prompt for the next address after the instruction. You may enter another instruction, or press RETURN.
 
-## .byte Entry
-
-To add specific bytes using the Assembler, enter
-
-**@addr .nn [nn] [nn] [nn]**
-
-with up to 4 bytes of hexadecimal numbers after a period. If you entered this in direct mode, wAx will provide a prompt for the next instruction.
-
 ## Forward Relative Branching
 
 https://youtu.be/LDU9IEIbsYM
