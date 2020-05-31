@@ -1,3 +1,5 @@
+_As of Release 3, the documentation does not match the videos for memory editing. Specifically, the **:** tool has been removed, and all editing is done with the **@** tool. The documentation below is up-to-date, and video updates are in progress._
+
 wAx offers two kinds of memory editors: A hex editor that can update up to four values per line, or a text editor that can update up to sixteen characters per line.
 
 ## Hex Editor
