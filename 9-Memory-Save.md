@@ -1,6 +1,6 @@
 https://youtu.be/5KokT55P6AQ
 
-To save a block of memory to disk, use this two-step process. Start by setting a breakpoint at the ending address of your block, the address after the last one you want to save:
+To save a block of memory to disk, use:
 
 **>start end name**
 
