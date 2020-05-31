@@ -6,7 +6,7 @@ https://youtu.be/V_3vnSeXgcM
 
 To edit memory locations as hexadecimal values, use
 
-**:addr nn [nn] [nn] [nn]**
+**@addr: nn [nn] [nn] [nn]**
 
 Where _addr_ is a valid 16-bit hexadecimal address, and each _nn_ is a valid 8-bit hexadecimal number. You may enter up to four values on each line.
 
@@ -18,7 +18,7 @@ https://youtu.be/-_hOUeXsGiE
 
 To edit memory locations as a string, use
 
-**:addr "string"**
+**@addr "string"**
 
 Where _addr_ is a valid 16-bit hexadecimal address, and _string_ is a PETSCII string up to sixteen characters in length, between double quotes.
 
