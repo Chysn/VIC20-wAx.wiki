@@ -11,7 +11,7 @@ After execution of the subroutine, the BRK trap will be invoked, and the registe
 
 To view and/or edit registers before executing a subroutine, enter the left arrow on a line by itself.
 
-**Note:** Using this command will enable wAx's break trapping. If you wish to disable it after execution, press STOP/RESTORE.
+**Note:** Using <- will enable wAx's break trapping. If you wish to disable it after execution, press STOP/RESTORE.
 
 ## Differences Between <- and SYS
 
