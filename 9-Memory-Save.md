@@ -4,7 +4,7 @@ To save a block of memory to disk, use:
 
 **>start end name**
 
-where _start_ and _end_ are valid 16-bit hexadecimal addresses, and _name_ is a string of up to 8 characters in length. Spaces will be removed from this name.
+where _start_ and _end_ are valid 16-bit hexadecimal addresses, and _name_ is a string of up to 8 characters in length, without spaces (spaces will be ignored).
 
 The addresses are starting and ending addresses of a memory range. wAx will save the specified memory range to disk, device #8. If you need a different device, you may change the DEVICE constant and re-assemble wAx.
 
