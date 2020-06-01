@@ -2,7 +2,7 @@ wAx offers two kinds of memory editors: A hex editor that can update up to four 
 
 ## Hex Editor
 
-https://youtu.be/m6Hbctadzw0
+https://youtu.be/DzlqB6zdi0c
 
 To edit memory locations as hexadecimal values, use
 
