@@ -2,7 +2,7 @@ https://youtu.be/81tGRKXzOOo
 
 To see a memory dump listing, enter
 
-**&addr**
+**#addr**
 
 where _addr_ is a valid 16-bit hexadecimal address.
 
