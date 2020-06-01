@@ -8,7 +8,7 @@ SYS 40960
 
 * _.addr_ Disassemble from address
 * _@addr mne [operand]_ Assemble at address
-* _#addr_ Memory dump from address
+* _,addr_ Memory dump from address
 * _@addr .nn [nn] [nn] [nn]_ Update memory at address
 * _@addr "string"_ Update string at address
 * _!addr_ Set breakpoint at address
