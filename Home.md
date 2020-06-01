@@ -1,4 +1,4 @@
-**Video Manual**: https://www.youtube.com/watch?v=ObDbgTEe60A&list=PLC5d4vp670Nu-dw8KbIhtJjpz7Y0RTM89
+**Video Manual**: https://www.youtube.com/playlist?list=PLC5d4vp670Nu-dw8KbIhtJjpz7Y0RTM89
 
 wAx is a machine language monitor for the Commodore VIC-20. wAx runs as a wedge in the BASIC environment. This means that wAx's commands, including assembly, can be executed from BASIC's direct mode, or within BASIC programs.
 
