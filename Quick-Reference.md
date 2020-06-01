@@ -17,7 +17,7 @@ SYS 40960
 * _<-addr_ Enable BRK trapping, execute subroutine at address, BRK after subroutine
 * _<-_ Show register display
 * _=addr nn [nn] [nn] [nn]_ Test memory at address, error if mismatch
-* _!end_ then _>start name_ Save memory in range to disk
+* _>start end name_ Save memory in range to disk
 * _$hex_ Show base-10 equivalent of a hexadecimal number
 * _STOP/RESTORE_ Disable BRK trapping
 
