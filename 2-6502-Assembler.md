@@ -10,7 +10,7 @@ wAx will assemble the instruction at the specified address. If the instruction w
 
 ## Forward Relative Branching
 
-https://youtu.be/LDU9IEIbsYM
+https://youtu.be/tPkia0p2MS8
 
 In cases where the target of a relative branch instruction (BEQ, BNE, BCC, etc.) in currently unknown, you may enter an asterisk (*) as the operand of a branch instruction, like
 
