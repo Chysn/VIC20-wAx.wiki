@@ -1,4 +1,4 @@
-**Direct Mode**: https://youtu.be/04QsWkK4ksU **BASIC**: https://youtu.be/IjkWEIqPZec
+**Direct Mode**: https://youtu.be/04QsWkK4ksU **BASIC**: https://youtu.be/xDrt2aTW60Q
 
 To assemble instructions, enter
 
