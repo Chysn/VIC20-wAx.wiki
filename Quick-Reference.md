@@ -18,7 +18,7 @@ SYS 40960
 * _<-_ Show register display
 * _=addr nn [nn] [nn] [nn]_ Test memory at address, error if mismatch
 * _>start end name_ Save memory in range to disk
-* _$hex_ Show base-10 equivalent of a hexadecimal number
+* _<name_ Load file on disk to memory
 * _STOP/RESTORE_ Disable BRK trapping
 
 **Note:** <- means the left-pointing arrow on the VIC-20's keyboard, the one in the upper left-hand corner.
