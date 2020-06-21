@@ -28,4 +28,4 @@ After the address, enter a quoted string of up to 16 characters in length.
 
 After the address, enter a 6502 instruction.
 
-Note that Code Search is a disassembly search that starts disassembling at the specified address, rather than a byte-by-byte pattern search. So the results may differ depending on the starting point.
+Code Search is a disassembly search that starts disassembling at the specified address, rather than a byte-by-byte pattern search. So the results may differ depending on the starting point.
