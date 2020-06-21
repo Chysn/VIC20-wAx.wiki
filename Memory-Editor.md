@@ -6,7 +6,9 @@ https://youtu.be/DzlqB6zdi0c
 
 To edit memory locations as hexadecimal values, use
 
-**@addr :nn [nn] [nn] [nn]**
+```wax
+@addr :nn [nn] [nn] [nn]
+```
 
 Where _addr_ is a valid 16-bit hexadecimal address, and each _nn_ is a valid 8-bit hexadecimal number. You may enter up to four values on each line in direct mode, and up to eight values in a BASIC program.
 
@@ -18,7 +20,9 @@ https://youtu.be/dipC7AuE9HY
 
 To edit memory locations as a string, use
 
-**@addr "string"**
+```wax
+@addr "string"
+```
 
 Where _addr_ is a valid 16-bit hexadecimal address, and _string_ is a PETSCII string up to sixteen characters in length, between double quotes.
 
@@ -28,6 +32,8 @@ wAx will update the memory at the specified address. If the string was updated i
 
 To edit a memory location as a binary number, use
 
-**@addr %bbbbbbbb**
+```wax
+@addr %bbbbbbbb
+```
 
 Where _addr_ is a valid 16-bit hexadecimal address, and each _b_ is a bit value 0 or 1.
