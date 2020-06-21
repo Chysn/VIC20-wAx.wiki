@@ -18,7 +18,7 @@ After the address, enter colon, and then up to eight hexadecimal bytes.
 
 ## Text Search
 
-**/addr "TEXT"**
+**/addr "string"**
 
 After the address, enter a quoted string of up to 16 characters in length.
 
