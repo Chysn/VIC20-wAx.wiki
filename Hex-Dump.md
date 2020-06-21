@@ -1,6 +1,6 @@
 https://youtu.be/Xjdx_4wyNC8
 
-To see a memory dump listing, enter
+To see a hex dump listing, enter
 
 **:[addr]**
 
@@ -11,3 +11,5 @@ wAx will display memory in hexadecimal bytes, four per line, including a display
 If you hold down Shift while the memory dump is listing, the memory dump will continue to run until you release Shift (or disengage Shift Lock).
 
 The list will immediately stop if you press the Stop key.
+
+You may cursor up to a hex dump line and change one or more of the values, and press Return. wAx will enter the memory editor after this.
