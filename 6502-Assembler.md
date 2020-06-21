@@ -2,7 +2,9 @@
 
 To assemble instructions, enter
 
-**@addr mne [operand]**
+``
+@addr mne [operand]
+``
 
 where _addr_ is a valid 16-bit hexadecimal address, _mne_ is a 6502 mnemonic, and _operand_ is a valid operand. A description of the 6502 instructions is beyond the scope of this document.
 
