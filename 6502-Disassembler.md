@@ -2,7 +2,9 @@ https://youtu.be/ObDbgTEe60A
 
 To disassemble instructions, enter
 
-**.[addr]**
+```wax
+.[addr]
+```
 
 where _addr_ is a valid 16-bit hexadecimal address. If _addr_ is not provided, wAx will disassemble from the persistent counter address.
 
