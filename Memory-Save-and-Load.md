@@ -6,7 +6,7 @@ To save a block of memory to disk or tape, use:
 
 **>start end "name"**
 
-where _start_ and _end_ are valid 16-bit hexadecimal addresses, and _name_ is a quoted string of up to 10 characters in length.
+where _start_ and _end_ are valid 16-bit hexadecimal addresses, and _name_ is a quoted string of up to 12 characters in length.
 
 The addresses are starting and ending addresses of a memory range. wAx will save the specified memory range to the last-used storage device number.
 
