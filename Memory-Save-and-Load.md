@@ -26,7 +26,7 @@ The specified program will be loaded into memory using the program's two-byte he
 
 ## Selecting the Device
 
-When wAx is started, it defaults to device #8, but it uses the last-used device after startup. You can change the device by either initiating a BASIC LOAD command, or by setting the device address in memory:
+When wAx is started, it defaults to device #8, but it uses the last-used device after startup. You can change the device number by either initiating a BASIC LOAD command followed by pressing Stop, or by setting the device address in memory:
 
 ```wax
 @00BA:01
