@@ -10,10 +10,28 @@ wAx will assemble the instruction at the specified address. If the instruction w
 
 ## Persistent Counter
 
-wAx keeps track of the address after the last assembled instruction. This address can be inserted into your code with the asterisk (*). This is especially useful when using BASIC programs for assembly.
+wAx keeps track of the address after the last assembled instruction. This address can be inserted into your code with the asterisk (*). This is especially useful when using BASIC programs for assembly. So instead of writing this:
 
 ```wax
 10 @1800 LDA #"J"
+20 @1802 JSR $FFD2
+30 @1805 BRK
+```
+you can write this:
+
+```wax
+10 @1800 LDA #"J"
+20 @*    JSR $FFD2
+30 @*    BRK
+```
+
+This allows you to easily relocate the code by changing its address on the first line.
+
+You may set the address of the persistent counter by using the * tool:
+
+```wax
+ 5 *1800
+10 @*    LDA #"J"
 20 @*    JSR $FFD2
 30 @*    BRK
 ```
