@@ -16,9 +16,10 @@ _pr_ is the Processor Status Register as a valid hexadecimal byte
 
 Note that you can set the registers for the next SYS or Subroutine Execution (<-) by cursoring up to the BRK display:
 
-**`BRK`<br/>**
-**` Y: X: A: P: S: PC::`<br/>**
-**`;12 34 56 78 71 1808`</br>**
+```wax
+ Y__X__A__P__S__PC__
+;12 34 56 78 71 1808
+```
 
 The Y,X,A, and P save locations will be set. The stack pointer and program counter will be ignored.
 
