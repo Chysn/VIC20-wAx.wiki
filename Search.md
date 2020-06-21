@@ -24,7 +24,7 @@ After the address, enter a quoted string of up to 16 characters in length.
 
 ## Code Search
 
-**/addr MNE [OP]**
+**/addr mne [operand]**
 
 After the address, enter a 6502 instruction.
 
