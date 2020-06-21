@@ -1,4 +1,4 @@
-wAx offers two kinds of memory editors: A hex editor that can update up to four values per line, or a text editor that can update up to sixteen characters per line.
+wAx offers three kinds of memory editors: A hex editor that can update up to four values per line, a text editor that can update up to sixteen characters per line, and a binary editor that can update one binary byte.
 
 ## Hex Editor
 
@@ -23,3 +23,11 @@ To edit memory locations as a string, use
 Where _addr_ is a valid 16-bit hexadecimal address, and _string_ is a PETSCII string up to sixteen characters in length, between double quotes.
 
 wAx will update the memory at the specified address. If the string was updated in direct mode, wAx will provide a prompt for the next address after the end of the string. You may enter additional values, or press RETURN. At each prompt, you may choose Hex Editor or Text Editor.
+
+## Binary Editor
+
+To edit a memory location as a binary number, use
+
+**@addr %bbbbbbbb**
+
+Where _addr_ is a valid 16-bit hexadecimal address, and each _b_ is a bit value 0 or 1.
