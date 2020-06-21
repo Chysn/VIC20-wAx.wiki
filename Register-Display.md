@@ -10,8 +10,10 @@ To re-enable BRK trapping, use the ! wedge command (see "5 Breakpoint Management
 
 # The Register Display
 
-**` Y: X: A: P: S: PC::`<br/>**
-**`;12 34 56 78 71 1808`</br>**
+```wax
+ Y__X__A__P__S__PC__
+;12 34 56 78 71 1808
+```
 
 The display, from left to right, shows the Y Register, the X Register, the Accumulator, the Processor Status, the Stack Pointer, and the Program Counter at the time of the BRK.
 
