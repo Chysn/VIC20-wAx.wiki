@@ -2,7 +2,9 @@ https://youtu.be/Xjdx_4wyNC8
 
 To see a hex dump listing, enter
 
-**:[addr]**
+```wax
+:[addr]
+```
 
 where _addr_ is a valid 16-bit hexadecimal address. If no address is provided, the memory dump will continue at the persistent counter address.
 
