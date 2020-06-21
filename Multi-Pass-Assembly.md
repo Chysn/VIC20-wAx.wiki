@@ -10,6 +10,10 @@ The cartridge version of wAx stores the symbol table between $02a2 and $02ff. Ea
 
 The user-defined labels stay defined until the symbol table is clear. The special label can be cleared (for use as a forward reference) with -> as an operand. The unresolved forward reference records are de-allocated when the the reference is resolved.
 
+## Handling Forward Reference Overflow
+
+### Direct Mode
+
 It's possible that, during the course of assembly, the forward reference table exceeds the allowed unresolved references. If this happens during direct mode assembly, wAx will throw a ?SYMBOL ERROR. This will alert you that you should examine the symbol table and either
 
 * Resolve one or more forward references
@@ -17,7 +21,7 @@ It's possible that, during the course of assembly, the forward reference table e
 * Use the special label by changing your operand to ->
 * Use a literal address
 
-## Handling Forward Reference Overflow
+### Multi-Pass Assembly with BASIC
 
 When the forward reference table is exceeded in the course of a BASIC program, wAx does not throw an error. This is because a BASIC program can check for this condition and do a second pass, resulting in successful assembly.
 
