@@ -2,7 +2,7 @@
 
 To assemble instructions, enter
 
-``
+``wax
 @addr mne [operand]
 ``
 
