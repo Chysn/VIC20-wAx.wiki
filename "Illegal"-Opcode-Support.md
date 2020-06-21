@@ -1,22 +1,10 @@
-https://youtu.be/DYRWQkK7uWc
+The **.** tool disassembles only the official 6502 instructions. To view disassembly with 6502 "illegal" instructions, use
 
-By default, wAx supports only the 56 original 6502 instructions. The 6502X table extension supports "illegal" opcodes for the 6502.
+**, [addr]**
 
-# Loading 6502X
+# 6502 Supported Instructions
 
-Make sure that the base wAx application is loaded first. And then:
-
-**LOAD "6502X",8,1:SYS40960**
-
-# Disabling 6502X
-
-You can simply re-load and re-start wAx; or you may do
-
-**POKE 43006,242:POKE 43007,0**
-
-# 6502X Supported Instructions
-
-The following opcodes are supported by the 6502X table extension. Don't ask me what they do; they're documented elsewhere. See, for example, https://csdb.dk/release/?id=185341
+The following illegal opcodes are supported by wAx. These are recognized by the assembler automatically, and they are disassembled when you use the **,** tool.
 
 ## ANC
 * **$0b** ANC #immediate
