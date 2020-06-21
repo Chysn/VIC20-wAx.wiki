@@ -14,4 +14,4 @@ To fill a block of memory with a specific byte pattern, use the following two-st
 
 And then, copy that pattern to the destination with
 
-*&start end **
+*&start end \**
