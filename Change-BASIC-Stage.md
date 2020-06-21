@@ -6,7 +6,7 @@ To change to another BASIC stage, use
 ^ start-page [end-page] [NEW]
 ```
 
-_Here, ^ means the up arrow character in the VIC-20 character set_
+Here, ^ means the up-pointing arrow on the VIC-20's keyboard
 
 where _start-page_ and _end-page_ are the start and end of BASIC memory on page boundaries. If _end-page_ is omitted, then the end page will be 3.5K after the start page. For example
 
