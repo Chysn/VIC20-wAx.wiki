@@ -2,9 +2,9 @@ https://youtu.be/Xjdx_4wyNC8
 
 To see a memory dump listing, enter
 
-**,addr**
+**:[addr]**
 
-where _addr_ is a valid 16-bit hexadecimal address.
+where _addr_ is a valid 16-bit hexadecimal address. If no address is provided, the memory dump will continue at the persistent counter address.
 
 wAx will display memory in hexadecimal bytes, four per line, including a display of the PETSCII characters for a selected range of values. 16 lines of four bytes will be displayed. You can display more by cursoring up and pressing RETURN.
 
