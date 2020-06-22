@@ -1,10 +1,10 @@
 wAx provides two helpful tools for hex-to-base10 and base10-to-hex conversion.
 
 ```wax
-$hex
+$hh[hh]
 ```
 
-where _hex_ is either an 8-bit or 16-bit hexadecimal value. wAx will display the base10 equivalent of the specified hexadecimal value.
+where _hh[hh]_ is either an 8-bit or 16-bit hexadecimal value. wAx will display the base10 equivalent of the specified hexadecimal value.
 
 ```wax
 #base10
