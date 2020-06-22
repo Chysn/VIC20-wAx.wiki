@@ -4,7 +4,7 @@ The **.** tool disassembles only the official 6502 instructions. To view disasse
 ,[addr]
 ```
 
-where _addr_ is a 16-bit hexadecimal address. Other than the display of undocumented instructions, the **,** tool behaves exactly like the **.** disassembly tool (see [6502 Disassembler(https://github.com/Chysn/wAx/wiki/6502-Disassembler)])
+where _addr_ is a 16-bit hexadecimal address. Other than the display of undocumented instructions, the **,** tool behaves exactly like the **.** disassembly tool ( see [6502 Disassembler(https://github.com/Chysn/wAx/wiki/6502-Disassembler)] ).
 
 ## Supported Instructions
 
