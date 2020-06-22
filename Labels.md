@@ -41,7 +41,7 @@ For instructions that require one-byte operands (immediate, zeropage, and X/Y in
 155 @*     JMP $EABF
 ```
 
-_A label may be placed alone on a line, or with instruction (or data) immediately after it on the same line._
+_A label may be placed alone on a line, or with an instruction (or data) immediately after it on the same line._
 
 ### Special Labels (-@ and ->)
 
