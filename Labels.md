@@ -24,7 +24,7 @@ Labels can be used before they are assigned to an address (called a "forward ref
 
 ### High and Low Bytes
 
-For instructions that require one-byte operands (for example, immediate and zeropage instructions), you may specify the high and low byte of a label by placing L or H immediately after the label:
+For instructions that require one-byte operands (immediate, zeropage, and X/Y indirect instructions), you may specify the high and low byte of a label by placing L or H immediately after the label:
 
 ```wax
 10 @900F -C ; SCREEN AND BORDER COLOR
