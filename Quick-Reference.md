@@ -85,7 +85,7 @@ $hh[hh]  ; Hex to base-10
 #number  ; Base-10 to Hex
 ```
 
-### Basic Stage
+### BASIC Stage
 
 ```wax
 ^start-page [end-page] [NEW]  ; Set stage address
