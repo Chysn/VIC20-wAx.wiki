@@ -6,24 +6,20 @@ wAx is a machine language monitor for the Commodore VIC-20. wAx runs as a BASIC 
 
 wAx includes the following tools:
 
-*. [6502 Disassembler](https://github.com/Chysn/wAx/wiki/6502-Disassembler)
-*. [6502 Assembler](https://github.com/Chysn/wAx/wiki/6502-Assembler)
-> * [Labels](https://github.com/Chysn/wAx/wiki/Labels)
-> * [Symbol Table Manager](https://github.com/Chysn/wAx/wiki/Symbol-Table-Manager)
-> * [Multi-Pass Assembly](https://github.com/Chysn/wAx/wiki/Multi-Pass-Assembly)
-> * [Undocumented Instruction Support](https://github.com/Chysn/wAx/wiki/Undocumented-Instruction-Support)
-*. [Hex Dump](https://github.com/Chysn/wAx/wiki/Hex-Dump)
-*. [Memory Editor](https://github.com/Chysn/wAx/wiki/Memory-Editor)
-*. [Register Editor](https://github.com/Chysn/wAx/wiki/Register-Editor)
-*. [Subroutine Execution](https://github.com/Chysn/wAx/wiki/Subroutine-Execution)
-*. [Breakpoint Manager](https://github.com/Chysn/wAx/wiki/Breakpoint-Manager)
-*. [Assertion Tester](https://github.com/Chysn/wAx/wiki/Assertion-Tester)
-*. [Memory Save and Load](https://github.com/Chysn/wAx/wiki/Memory-Save-and-Load)
-*. [Search (hex, text, and code)](https://github.com/Chysn/wAx/wiki/Search)
-*. [Copy](https://github.com/Chysn/wAx/wiki/Copy-and-Fill)
-*. [Pattern Fill](https://github.com/Chysn/wAx/wiki/Copy-and-Fill#fill)
-*. [Numeric Conversion](https://github.com/Chysn/wAx/wiki/Numeric-Conversion)
-*. [Change BASIC Stage](https://github.com/Chysn/wAx/wiki/Change-BASIC-Stage)
+1. [6502 Disassembler](https://github.com/Chysn/wAx/wiki/6502-Disassembler)
+1. [6502 Assembler](https://github.com/Chysn/wAx/wiki/6502-Assembler) | [Labels](https://github.com/Chysn/wAx/wiki/Labels) | [Symbol Table Manager](https://github.com/Chysn/wAx/wiki/Symbol-Table-Manager) | [Multi-Pass Assembly](https://github.com/Chysn/wAx/wiki/Multi-Pass-Assembly) | [Undocumented Instruction Support](https://github.com/Chysn/wAx/wiki/Undocumented-Instruction-Support)
+1. [Hex Dump](https://github.com/Chysn/wAx/wiki/Hex-Dump)
+1. [Memory Editor](https://github.com/Chysn/wAx/wiki/Memory-Editor)
+1. [Register Editor](https://github.com/Chysn/wAx/wiki/Register-Editor)
+1. [Subroutine Execution](https://github.com/Chysn/wAx/wiki/Subroutine-Execution)
+1. [Breakpoint Manager](https://github.com/Chysn/wAx/wiki/Breakpoint-Manager)
+1. [Assertion Tester](https://github.com/Chysn/wAx/wiki/Assertion-Tester)
+1. [Memory Save and Load](https://github.com/Chysn/wAx/wiki/Memory-Save-and-Load)
+1. [Search (hex, text, and code)](https://github.com/Chysn/wAx/wiki/Search)
+1. [Copy](https://github.com/Chysn/wAx/wiki/Copy-and-Fill)
+1. [Pattern Fill](https://github.com/Chysn/wAx/wiki/Copy-and-Fill#fill)
+1. [Numeric Conversion](https://github.com/Chysn/wAx/wiki/Numeric-Conversion)
+1. [Change BASIC Stage](https://github.com/Chysn/wAx/wiki/Change-BASIC-Stage)
 
 ## Other Topics
 
