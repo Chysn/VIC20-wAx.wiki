@@ -48,7 +48,7 @@ _A label may be placed alone on a line, or with instruction (or data) immediatel
 You may use @ as a special looping label. @ can be re-defined and re-used throughout your program as needed:
 
 ```wax
-5 @FFD2 -O ; CHROUT
+5 @FFD2 -O ; DEFINE LABEL FOR CHROUT
 10 *1800
 15 @*    LDY #11
 20 @* -@ LDA -D,Y
