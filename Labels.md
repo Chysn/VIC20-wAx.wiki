@@ -65,9 +65,9 @@ You may use -@ for anything you can use labels for; but it is designed to be a l
 Unlike other labels, the special label -@ can be cleared during assembly by using the -> label. This allows -@ to be used as a forward reference label multiple times:
 
 ```wax
-@*    BCC -> ; BRANCH TO THE NEXT @
+@*    BCC -> ; BRANCH TO THE NEXT -@
 @*    BRK
-@* -@ BEQ -> ; BRANCH TO THE NEXT @
+@* -@ BEQ -> ; BRANCH TO THE NEXT -@
 @*    BRK
 @* -@ ORA $FB
 @;    etc...
