@@ -96,6 +96,6 @@ You may set the address of the persistent counter by using the * tool:
 An * is replaced with the persistent counter address in wAx commands, except for within the * tool itself, and within quoted strings. If, for some reason, you use it as an operand, you'll need to use the $:
 
 ```wax
-@1800 JSR -S
+@1800 JSR $CB1E
 @1803 JMP $*
 ```
