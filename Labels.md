@@ -1,6 +1,6 @@
 wAx is a "somewhat symbolic assembler." Addresses can be represented as single-character labels* prefixed with the minus sign.
 
-_* A label name may be a digit (0-9) or letter (A-Z). There are also special labels (@ and >) which will be addressed further down_
+_* A label name may be a digit (0-9) or letter (A-Z). There are also special labels (-@ and ->) which will be addressed further down_
 
 ```wax
 10 @1800 LDA #"J"
