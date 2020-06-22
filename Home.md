@@ -1,6 +1,6 @@
 **Video Manual**: https://www.youtube.com/playlist?list=PLC5d4vp670Nu-dw8KbIhtJjpz7Y0RTM89
 
-wAx is a machine language monitor for the Commodore VIC-20. wAx runs as a BASIC extension. This means that wAx's commands, including assembly, can be executed from BASIC's direct mode, or within BASIC programs.
+wAx is a machine language monitor for the Commodore VIC-20. wAx runs as a BASIC extension. This means that wAx's commands, including assembly, can be executed from BASIC's direct mode, or within BASIC programs. wAx is a "somewhat symbolic assembler," offering labels and forward references.
 
 wAx includes the following tools:
 
