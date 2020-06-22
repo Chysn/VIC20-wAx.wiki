@@ -40,7 +40,7 @@ Stop/Restore ; Disable BRK trapping
 ```wax
 <-addr ; Left-arrow
 ````
-*Note* <- means the left-pointing arrow on the VIC-20's keyboard, the one in the upper left-hand corner. 
+**Note** <- means the left-pointing arrow on the VIC-20's keyboard, the one in the upper left-hand corner. 
 
 ### Memory Save/Load
 
@@ -80,4 +80,4 @@ Stop/Restore ; Disable BRK trapping
 ^                             ; Show stage address
 ```
 
-*Note* ^ means the up-pointing arrow on the VIC-20's keyboard.
+**Note** ^ means the up-pointing arrow on the VIC-20's keyboard.
