@@ -23,8 +23,8 @@ wAx stops parsing text after a semicolon, so everything after a semicolon is a c
 wAx supports several types of operands for immediate mode instructions (e.g., LDA #)
 
 ```wax
-@1800 LDA #$0C        ; HEX
-@1802 LDY #"J"        ; CHARACTER
+@1800 LDA #$0C        ; HEX BYTE
+@1802 LDY #"J"        ; PETSCII CHARACTER
 @1804 LDX #%10011011  ; BINARY BYTE
 @1806 CMP #7          ; BASE-10 BYTE
 ```
