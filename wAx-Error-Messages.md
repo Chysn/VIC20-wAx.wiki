@@ -42,9 +42,8 @@ Example
 
 The Symbol Error is a catch-all error for symbolic assembly issues. It can mean
 
-(1) The label is invalid. There's a missing or illegal character after the label sigil (minus sign). Valid labels are digits (0-9), letters (A-Z), or the special labels @ and >
-
-(2) Too many symbols have been defined. Up to 18 labels may be defined, and up to 12 unresolved forward definitions can be stored.
+1. The label is invalid. There's a missing or illegal character after the label sigil (minus sign). Valid labels are digits (0-9), letters (A-Z), or the special labels @ and >
+1. Too many symbols have been defined. Up to 18 labels may be defined, and up to 12 unresolved forward definitions can be stored.
 
 ```wax
 Example
