@@ -5,12 +5,12 @@ https://youtu.be/kdqou8TXDs0
 To save a block of memory to disk or tape, use:
 
 ```wax
->start end ["name"]
+>start end+1 ["name"]
 ```
 
 where _start_ and _end_ are valid 16-bit hexadecimal addresses, and _name_ is a quoted string of up to 12 characters in length. The name may be omitted if you are saving to tape.
 
-The addresses are starting and ending addresses of a memory range. wAx will save the specified memory range to the last-used storage device number.
+The addresses are starting and ending addresses of a memory range. wAx will save the specified memory range to the last-used storage device number. Note that the end address should be the location _after_ the last location you want to save.
 
 **Note**: Memory Save will clear your breakpoint before saving.
 
