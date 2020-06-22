@@ -13,21 +13,20 @@
 @addr%bbbbbbbb
 ```
 
+### Symbol Management
+
+```wax
+*addr ; Set persistent counter
+*     ; Show symbol table
+*-    ; Clear symbol table
+```
+
 ### Memory Dump
 
 ```wax
 :addr ; Hex
 %addr ; Binary
 ```
-
-### Breakpoint Management
-
-```wax
-!addr        ; Set breakpoint, enable BRK trapping
-!            ; Clear breakpoint, enable BRK trapping
-Stop/Restore ; Disable BRK trapping
-```
-
 ### Register Management
 
 ```wax
@@ -41,6 +40,14 @@ Stop/Restore ; Disable BRK trapping
 <-addr ; Left-arrow
 ````
 **Note** <- means the left-pointing arrow on the VIC-20's keyboard, the one in the upper left-hand corner. 
+
+### Breakpoint Management
+
+```wax
+!addr        ; Set breakpoint, enable BRK trapping
+!            ; Clear breakpoint, enable BRK trapping
+Stop/Restore ; Disable BRK trapping
+```
 
 ### Memory Save/Load
 
@@ -65,12 +72,17 @@ Stop/Restore ; Disable BRK trapping
 /addr mne [operand]
 ```
 
-### Symbol Management
+### Assertion Tester
 
 ```wax
-*addr ; Set persistent counter
-*     ; Show symbol table
-*-    ; Clear symbol table
+=addr nn [nn] [nn] [nn] [nn] [nn] [nn] [nn]
+```
+
+### Numeric Conversion
+
+```wax
+$hh[hh]  ; Hex to base-10
+#number  ; Base-10 to Hex
 ```
 
 ### Basic Stage
