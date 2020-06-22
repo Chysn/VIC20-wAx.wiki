@@ -2,7 +2,7 @@ wAx supports three kinds of memory search, hex search, text search, and code sea
 
 ```wax
 /addr pattern
-```wax
+```
 
 where _addr_ is a valid 16-bit hexadecimal address, and _pattern_ is one of three types of search requests.
 
