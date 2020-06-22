@@ -1,10 +1,12 @@
 The **.** tool disassembles only the official 6502 instructions. To view disassembly with 6502 "illegal" instructions, use
 
-**,[addr]**
+```wax
+,[addr]
+```
 
-where _addr_ is a 16-bit hexadecimal address. Other than the display of undocumented instructions, the **,** took behaves exactly like the **.** disassembly tool.
+where _addr_ is a 16-bit hexadecimal address. Other than the display of undocumented instructions, the **,** tool behaves exactly like the **.** disassembly tool.
 
-# Supported Instructions
+## Supported Instructions
 
 The following illegal opcodes are supported by wAx. These are recognized by the assembler automatically, and they are disassembled when you use the **,** tool.
 
