@@ -8,7 +8,7 @@ To disassemble instructions, enter
 
 where _addr_ is a valid 16-bit hexadecimal address. If _addr_ is not provided, wAx will disassemble from the persistent counter address.
 
-wAx will disassemble 16 lines of instructions starting at the specified address. You can display more pressing RETURN.
+wAx will disassemble 16 lines of instructions starting at the specified address. You can display more by pressing RETURN.
 
 If you hold down Shift while the disassembly is listing, the disassembly will continue to run until you release Shift (or disengage Shift Lock).
 
