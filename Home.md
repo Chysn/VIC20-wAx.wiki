@@ -4,9 +4,7 @@ wAx is a machine language monitor for the Commodore VIC-20. wAx runs as a BASIC 
 
 wAx has most of the usual monitor tools, but has some unique features as well. wAx is a "somewhat symbolic assembler," offering labels and forward references, multi-pass assembly capability, and code relocation. It provides optional built-in support of an extended instruction set in the form of 6502 "illegal" opcodes. It provides for code unit testing with an assertion tester and staging environment selection for multiple BASIC programs in memory.
 
-## Tools
-
-wAx includes the following tools:
+## Table of Contents
 
 1. [6502 Disassembler](https://github.com/Chysn/wAx/wiki/6502-Disassembler)
 1. [6502 Assembler](https://github.com/Chysn/wAx/wiki/6502-Assembler)
