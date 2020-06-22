@@ -52,8 +52,8 @@ Stop/Restore ; Disable BRK trapping
 ### Memory Save/Load
 
 ```wax
->start end ["filename"] ; Save
-<["filename"]           ; Load
+>start end+1 ["filename"] ; Save
+<["filename"]             ; Load
 ```
 
 ### Copy and Pattern Fill
