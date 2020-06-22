@@ -1,31 +1,83 @@
-# Starting wAx
+### Disassemble from Address
 
-LOAD "WAX",8,1
+```wax
+.addr ; Official 6502 instructions
+,addr ; Plus Undocumented instructions
+```
+### Assemble at Address
 
-SYS 40960
+```wax
+@addr mne [operand]
+@addr "string"
+@addr:nn [nn] [nn] [nn]
+@addr%bbbbbbbb
+```
 
-# Commands
+### Memory Dump
 
-* _.addr_ Disassemble from address
-* _,addr_ Disassemble from address with undocumented instructions
-* _@addr mne [operand]_ Assemble at address
-* _:addr_ Memory dump from address
-* _@addr .nn [nn] [nn] [nn]_ Update memory at address
-* _@addr "string"_ Update string at address
-* _!addr_ Set breakpoint at address
-* _!_ Clear breakpoint, enable BRK trapping
-* _;yr [xr] [ac] [pr]_ Set registers
-* _<-addr_ Enable BRK trapping, execute subroutine at address, BRK after subroutine
-* _<-_ Show register display
-* _=addr nn [nn] [nn] [nn]_ Test memory at address, error if mismatch
-* _>start end "name"_ Save memory in range to disk or tape
-* _<["name"]_ Load file on disk or tape to memory
-* _&start end target_ Copy memory
-* _/addr pattern_ Search memory
-* _*addr_ Set persistent counter address
-* _*_ Show symbol table
-* _*-_ Clear symbol table
-* _^start-page [end-page] [NEW]_ Set BASIC stage
-* _STOP/RESTORE_ Disable BRK trapping
+```wax
+:addr ; Hex
+%addr ; Binary
+```
 
-**Note:** <- means the left-pointing arrow on the VIC-20's keyboard, the one in the upper left-hand corner. ^ means the up-pointing arrow on the VIC-20's keyboard.
+### Breakpoint Management
+
+```wax
+!addr        ; Set breakpoint, enable BRK trapping
+!            ; Clear breakpoint, enable BRK trapping
+Stop/Restore ; Disable BRK trapping
+```
+
+### Register Management
+
+```wax
+<-    ; Left-arrow, display registers
+;yr [xr] [ac] [pr]
+```
+
+### Execute Subroutine
+
+```wax
+<-addr ; Left-arrow
+````
+*Note* <- means the left-pointing arrow on the VIC-20's keyboard, the one in the upper left-hand corner. 
+
+### Memory Save/Load
+
+```wax
+>start end ["filename"] ; Save
+<["filename"]           ; Load
+```
+
+### Copy and Pattern Fill
+
+```wax
+&start end target ; Copy
+@start "pattern"  ; Pattern Fill
+&start end *      ; ,,
+```
+
+### Search
+
+```wax
+/addr:nn [nn] [nn] [nn] [nn] [nn] [nn] [nn]
+/addr "string" ; Up to 16 characters
+/addr mne [operand]
+```
+
+### Symbol Management
+
+```wax
+*addr ; Set persistent counter
+*     ; Show symbol table
+*-    ; Clear symbol table
+```
+
+### Basic Stage
+
+```wax
+^start-page [end-page] [NEW]  ; Set stage address
+^                             ; Show stage address
+```
+
+*Note* ^ means the up-pointing arrow on the VIC-20's keyboard.
