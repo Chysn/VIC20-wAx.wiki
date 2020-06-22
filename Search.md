@@ -1,6 +1,8 @@
 wAx supports three kinds of memory search, hex search, text search, and code search. The basic syntax for search is:
 
-**/addr pattern*
+```wax
+/addr pattern
+```wax
 
 where _addr_ is a valid 16-bit hexadecimal address, and _pattern_ is one of three types of search requests.
 
@@ -12,19 +14,25 @@ The exit the search before 4K, press Stop. wAx will display the address that wou
 
 ## Hex Search
 
-**/addr:nn [nn] [nn] [nn] [nn] [nn] [nn] [nn]**
+```wax
+/addr:nn [nn] [nn] [nn] [nn] [nn] [nn] [nn]
+```
 
 After the address, enter colon, and then up to eight hexadecimal bytes.
 
 ## Text Search
 
-**/addr "string"**
+```wax
+/addr "string"
+```
 
 After the address, enter a quoted string of up to 16 characters in length.
 
 ## Code Search
 
-**/addr mne [operand]**
+```wax
+/addr mne [operand]
+```
 
 After the address, enter a 6502 instruction.
 
