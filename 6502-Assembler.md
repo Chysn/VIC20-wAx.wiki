@@ -59,7 +59,7 @@ You may enter up to four bytes (in direct mode) or up to eight bytes (in a BASIC
 
 ### Binary Bytes
 
-You may enter one binary character (eight bits) using a percent sign:
+You may enter one binary byte (eight bits) using a percent sign:
 
 ```wax
 @1800 %00110001
@@ -67,7 +67,7 @@ You may enter one binary character (eight bits) using a percent sign:
 
 ## The Persistent Counter
 
-wAx keeps track of the address after the last assembled instruction. This address can be inserted into your code with the asterisk (*). This is especially useful when using BASIC programs for assembly. So instead of writing this:
+wAx keeps track of the address _after_ the last-assembled instruction. This address can be inserted into your code with the asterisk (*). This is especially useful when using BASIC programs for assembly. So instead of writing this:
 
 ```wax
 10 @1800 LDA #"J"
@@ -92,3 +92,5 @@ You may set the address of the persistent counter by using the * tool:
 20 @*    JSR $FFD2
 30 @*    BRK
 ```
+
+An * is replaced with the persistent counter address in wAx commands, except for within the * tool itself, and within quoted strings.
