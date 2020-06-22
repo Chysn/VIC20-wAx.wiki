@@ -8,7 +8,10 @@ wAx includes the following tools:
 
 1. [6502 Disassembler](https://github.com/Chysn/wAx/wiki/6502-Disassembler)
 1. [6502 Assembler](https://github.com/Chysn/wAx/wiki/6502-Assembler)
-[Labels](https://github.com/Chysn/wAx/wiki/Labels) | [Symbol Table Manager](https://github.com/Chysn/wAx/wiki/Symbol-Table-Manager) | [Multi-Pass Assembly](https://github.com/Chysn/wAx/wiki/Multi-Pass-Assembly) | [Undocumented Instruction Support](https://github.com/Chysn/wAx/wiki/Undocumented-Instruction-Support)
+    * [Labels](https://github.com/Chysn/wAx/wiki/Labels)
+    * [Symbol Table Manager](https://github.com/Chysn/wAx/wiki/Symbol-Table-Manager)
+    * [Multi-Pass Assembly](https://github.com/Chysn/wAx/wiki/Multi-Pass-Assembly)
+    * [Undocumented Instruction Support](https://github.com/Chysn/wAx/wiki/Undocumented-Instruction-Support)
 1. [Hex Dump](https://github.com/Chysn/wAx/wiki/Hex-Dump)
 1. [Memory Editor](https://github.com/Chysn/wAx/wiki/Memory-Editor)
 1. [Register Editor](https://github.com/Chysn/wAx/wiki/Register-Editor)
