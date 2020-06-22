@@ -31,7 +31,7 @@ wAx has most of the usual monitor tools, but has some unique features as well. w
     * [Text Search](https://github.com/Chysn/wAx/wiki/Search#text-search)
     * [Code Search](https://github.com/Chysn/wAx/wiki/Search#code-search)
 * [Copy](https://github.com/Chysn/wAx/wiki/Copy-and-Fill)
-    * [Pattern Fill](https://github.com/Chysn/wAx/wiki/Copy-and-Fill#fill)
+    * [Pattern Fill](https://github.com/Chysn/wAx/wiki/Copy-and-Fill#pattern-fill)
 * [Numeric Conversion](https://github.com/Chysn/wAx/wiki/Numeric-Conversion)
 * [Change BASIC Stage](https://github.com/Chysn/wAx/wiki/Change-BASIC-Stage)
 
