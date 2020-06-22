@@ -2,7 +2,7 @@ wAx's memory usage is generally unobtrusive and leaves most common storage optio
 
 ## Persistent Counter: $0003-$0004
 
-$0003 and $0004 will be overwritten by most wAx operations, to store the potential address of the next instruction or list operation. You can usually overwrite this within programs, as the persistent address is usually set explicitly just before implicit use.
+$0003 and $0004 will be overwritten by most wAx operations, to store the potential address of the next instruction or list operation. You can usually overwrite this within programs, as the persistent counter is usually set explicitly just before implicit use.
 
 ## Zeropage Temporary Workspace: $00a3-$00b2
 
