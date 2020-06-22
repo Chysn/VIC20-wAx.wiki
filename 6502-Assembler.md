@@ -26,7 +26,7 @@ wAx supports several types of operands for immediate mode instructions (e.g., LD
 @1800 LDA #$0C        ; HEX BYTE
 @1802 LDY #"J"        ; PETSCII CHARACTER
 @1804 LDX #%10011011  ; BINARY BYTE
-@1806 CMP #7          ; BASE-10 BYTE
+@1806 CMP #250        ; BASE-10 BYTE
 ```
 ## Accumulator Mode Operand
 
