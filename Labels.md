@@ -45,7 +45,7 @@ _A label may be placed alone on a line, or with instruction (or data) immediatel
 
 ### Special Labels (-@ and ->)
 
-You may use -@ as a special looping label. -@ can be re-defined and re-used throughout your program as needed:
+You may use -@ for anything you can use labels for; but it is designed to be a local looping label. -@ can be re-defined and re-used throughout your program as needed, to take the pressure off of other labels:
 
 ```wax
 5 @FFD2 -O ; DEFINE LABEL FOR CHROUT
