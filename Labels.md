@@ -62,7 +62,7 @@ You may use -@ for anything you can use labels for; but it is designed to be a l
 40 @*    RTS
 50 @* -D "HELLO WORLD"
 ```
-Unlike other labels, the special label -@ can be cleared during assembly by using the -> label. This allows -@ to be used as a forward reference label multiple times:
+Unlike other labels, the special label's definition can be cleared during assembly by using the -> label. This allows -@ to be used as a forward reference multiple times:
 
 ```wax
 @*    BCC -> ; BRANCH TO THE NEXT -@
