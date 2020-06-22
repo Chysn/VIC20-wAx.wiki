@@ -18,7 +18,7 @@ wAx has most of the usual monitor tools, but has some unique features as well. w
     * [Symbol Table Manager](https://github.com/Chysn/wAx/wiki/Symbol-Table-Manager)
     * [Multi-Pass Assembly](https://github.com/Chysn/wAx/wiki/Multi-Pass-Assembly)
     * [Undocumented Instruction Support](https://github.com/Chysn/wAx/wiki/Undocumented-Instruction-Support)
-* [Hex Dump](https://github.com/Chysn/wAx/wiki/Hex-Dump)
+* [Memory Dump](https://github.com/Chysn/wAx/wiki/Memory-Dump)
 * [Memory Editor](https://github.com/Chysn/wAx/wiki/Memory-Editor)
 * [Register Editor](https://github.com/Chysn/wAx/wiki/Register-Editor)
     * [Register Display](https://github.com/Chysn/wAx/wiki/Register-Display)
