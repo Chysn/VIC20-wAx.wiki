@@ -1,16 +1,16 @@
-wAx uses the following memory locations:
+wAx's memory usage is generally unobtrusive and leaves most common storage options open to the programmer, but it is helpful for the programmer to understand wAx's memory footprint. wAx uses the following memory locations:
 
 ## Persistent Counter: $0003-$0004
 
 $0003 and $0004 will be overwritten by most wAx operations, to store the potential address of the next instruction or list operation. You can usually overwrite this within programs, as the persistent address is usually set explicitly just before implicit use.
 
-## Zeropage Workspace: $00a3-$00b2
+## Zeropage Temporary Workspace: $00a3-$00b2
 
 wAx uses this space during the course of all operations, but restores it after the operation has completed. So you can use this space in your own programs (usually) without affecting wAx, and (usually) without wAx affecting your programs.
 
-## Temporary Workspace: $0230-$0255
+## Temporary Buffer Workspace: $0230-$0255
 
-wAx uses this space when a wAx command is issued. Otherwise, this space is used by BASIC as the input buffer. Since wAx commands are always one line or less, wAx can divide this buffer space up for temporary use for its own input buffer, output buffer, and safekeeping of the zeropage workspace ($00a3-$00b2).
+wAx uses this space when a wAx command is issued. Otherwise, this space is used by BASIC as the input buffer. Since wAx commands are always one line or less, wAx can divide this buffer space up for temporary use for its own input buffer, output buffer, and safekeeping of the zeropage workspace ($00a3-$00b2). Once wAx is done with its operation, this area is available for BASIC's normal use.
 
 ## Breakpoint Storage: $0256-$0258
 
