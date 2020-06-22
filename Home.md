@@ -21,6 +21,14 @@ Please see the Wiki page for each tool for specific instructions.
 
 # Starting wAx
 
+## From Cartridge
+
+With your VIC-20 turned off, plug the wAx cartridge in, then power up your VIC. Start wAx with
+
+**SYS 6*4096**
+
+## From Disk or SD Card
+
 Load wAx with
 
 **LOAD "WAX4K",8,1**
