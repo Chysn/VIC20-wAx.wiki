@@ -31,11 +31,11 @@ wAx includes the following tools:
 1. [Numeric Conversion](https://github.com/Chysn/wAx/wiki/Numeric-Conversion)
 1. [Change BASIC Stage](https://github.com/Chysn/wAx/wiki/Change-BASIC-Stage)
 
-## Other Topics
+## Appendices
 
-* [wAx Error Messages](https://github.com/Chysn/wAx/wiki/wAx-Error-Messages)
-* [wAx Memory Usage](https://github.com/Chysn/wAx/wiki/wAx-Memory-Usage)
-* [Quick Reference](https://github.com/Chysn/wAx/wiki/Quick-Reference)
+* [Appendix A: wAx Error Messages](https://github.com/Chysn/wAx/wiki/wAx-Error-Messages)
+* [Appendix B: wAx Memory Usage](https://github.com/Chysn/wAx/wiki/wAx-Memory-Usage)
+* [Appendix C: Quick Reference](https://github.com/Chysn/wAx/wiki/Quick-Reference)
 
 Please see the Wiki page for each tool for specific instructions.
 
