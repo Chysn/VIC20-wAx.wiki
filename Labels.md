@@ -11,7 +11,7 @@ _* A label name may be a digit (0-9) or letter (A-Z). There are also special lab
 60 @*    RTS
 ```
 
-Labels can be used after (as above) or before they are assigned to an address, like this:
+Labels can be used before they are assigned to an address (called a "forward reference"), like this:
 
 ```wax
 100 @*    LDA $912D
