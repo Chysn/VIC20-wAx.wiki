@@ -1,6 +1,6 @@
 wAx is a "somewhat symbolic assembler." Addresses can be represented as single-character labels* prefixed with the minus sign.
 
-_* A label name may be a digit (0-9) or letter (A-Z). There is also a special label (-@), [which is discussed here](https://github.com/Chysn/wAx/wiki/Labels#special-label--)_
+_* A label name may be a digit (0-9) or letter (A-Z). There is also a special label -@, [which is discussed here](https://github.com/Chysn/wAx/wiki/Labels#special-label--)_
 
 ```wax
 10 @1800 LDA #"J"
@@ -43,7 +43,7 @@ For instructions that require one-byte operands (immediate, zeropage, and X/Y in
 
 _A label may be placed alone on a line, or with an instruction (or data) immediately after it on the same line._
 
-### Special Label (-@)
+### Special Label -@
 
 You may use -@ for anything you can use labels for; but it is designed to be a local looping label. -@ can be re-defined and re-used throughout your program as needed, to take the pressure off of symbol table entries:
 
