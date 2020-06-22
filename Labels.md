@@ -43,6 +43,10 @@ For instructions that require one-byte operands (immediate, zeropage, and X/Y in
 
 _A label may be placed alone on a line, or with an instruction (or data) immediately after it on the same line._
 
+### Redefinition
+
+wAx allows symbol redefinition without restriction. If a symbol is defined when its label is used as an operand, the operand will always be the symbol's value _at the time the label is used_. Since developers may lose track of multiple definitions, redefinition is discouraged. If you need a useful convention for local loops, see the special label -@, described in the next section.
+
 ### Special Label -@
 
 You may use -@ for anything you can use labels for; but it is designed to be a local looping label. -@ can be re-defined and re-used throughout your program as needed, to take the pressure off of symbol table entries:
