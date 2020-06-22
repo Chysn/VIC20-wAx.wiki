@@ -43,9 +43,9 @@ For instructions that require one-byte operands (immediate, zeropage, and X/Y in
 
 _A label may be placed alone on a line, or with instruction (or data) immediately after it on the same line._
 
-### Special Labels (@ and >)
+### Special Labels (-@ and ->)
 
-You may use @ as a special looping label. @ can be re-defined and re-used throughout your program as needed:
+You may use -@ as a special looping label. -@ can be re-defined and re-used throughout your program as needed:
 
 ```wax
 5 @FFD2 -O ; DEFINE LABEL FOR CHROUT
@@ -58,7 +58,7 @@ You may use @ as a special looping label. @ can be re-defined and re-used throug
 40 @*    RTS
 50 @* -D "HELLO WORLD"
 ```
-Unlike other labels, the special label @ can be cleared during assembly by using the > label. This allows @ to be used as a forward reference label multiple times:
+Unlike other labels, the special label -@ can be cleared during assembly by using the -> label. This allows -@ to be used as a forward reference label multiple times:
 
 ```wax
 @*    BCC -> ; BRANCH TO THE NEXT @
