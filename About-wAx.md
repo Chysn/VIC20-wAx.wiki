@@ -6,4 +6,4 @@ But it also has features that are unique or uncommon in native assemblers. wAx i
 
 wAx is an open-source product, released under the M.I.T. license. It is designed to be the best native assembler for the VIC-20 that no-money can buy. I hope you enjoy it.
 
-wAx is coming soon to cartridge for the VIC-20, with a bound dead-tree user manual.
+wAx is coming soon to cartridge for the VIC-20, with a bound dead-tree user manual included.
