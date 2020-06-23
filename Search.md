@@ -10,7 +10,7 @@ Search searches for the pattern for 4096 bytes (4K), starting at the specified a
 
 To extend the search beyond 4K, hold down the Shift key, or engage Shift Lock. The search will continue as long as Shift is engaged.
 
-The exit the search before 4K, press Stop. wAx will display the address that would have been searched next if you had not pressed Stop.
+To exit the search before 4K, press Stop. wAx will display the address that would have been searched next if you had not pressed Stop.
 
 ## Hex Search
 
