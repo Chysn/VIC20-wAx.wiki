@@ -14,7 +14,7 @@ where _start-page_ and _end-page_ are the start and end of BASIC memory on page 
 ^ 10
 ```
 
-will reset the stage back to the default of an unexpanded VIC-20. If you provide page-end, the stage will end at the specified page. For example
+will reset the stage back to the default of an unexpanded VIC-20. If you provide _page-end_, the stage will end at the specified page. For example
 
 ```wax
 ^ A0 A2 NEW
@@ -22,6 +22,6 @@ will reset the stage back to the default of an unexpanded VIC-20. If you provide
 
 will create a new 512-byte BASIC stage at $a000.
 
-If you add NEW after the page numbers, wAx will set the first three bytes of the stage to $00. If you don't do this before the first use of a stage, the Stage tool may lock up. If this happens, simply exit with Stop/Restore, and try entering the stage again with NEW.
+If you add NEW after the page numbers, wAx will set the first three bytes at the stage to $00. If you don't do this before the first use of a stage, the Stage tool may lock up. If this happens, simply exit with Stop/Restore, and try entering the stage again with NEW.
 
 If you enter ^ on a line by itself, wAx will display the start of the current BASIC stage.
