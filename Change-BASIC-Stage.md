@@ -8,7 +8,7 @@ To change to another BASIC stage, use
 
 Here, ^ means the up-pointing arrow on the VIC-20's keyboard
 
-where _start-page_ and _end-page_ are the start and end of BASIC memory on page boundaries. If _end-page_ is omitted (or if it is lower than the start page), then the end page will be 3.5K after the start page. For example
+where _start-page_ and _end-page_ are valid 8-bit hexadecimal numbers. They represent the start and end of BASIC memory on page boundaries. If _end-page_ is omitted (or if it is lower than the start page), then the end page will be 3.5K after the start page. For example
 
 ```wax
 ^ 10
