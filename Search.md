@@ -1,4 +1,4 @@
-wAx supports three kinds of memory search, hex search, text search, and code search. The basic syntax for search is:
+wAx supports three kinds of memory search: hex search, text search, and code search. The basic syntax for search is:
 
 ```wax
 /addr pattern
