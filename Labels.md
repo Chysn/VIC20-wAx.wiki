@@ -38,7 +38,7 @@ For instructions that require one-byte operands (immediate, zeropage, and X/Y in
 140 @*     RTS
 145 @* -I
 150 @*     INC -C
-155 @*     JMP $EABF
+155 @*     JMP $EAFB
 ```
 
 _A label may be placed alone on a line, or with an instruction (or data) immediately after it on the same line._
