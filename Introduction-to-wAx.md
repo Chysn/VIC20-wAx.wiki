@@ -4,4 +4,4 @@ wAx has most of the usual monitor tools like assembly, disassembly, hex and text
 
 But it also has features that are unique or uncommon in native assemblers. wAx is a "somewhat symbolic assembler," bringing labels and forward references, multi-pass assembly capability, and code relocation. It offers optional built-in support of an extended instruction set in the form of 6502 "illegal" opcodes. It provides for code unit testing with an assertion tester and staging environment selection for multiple BASIC programs in memory.
 
-wAx is an open-source product, released under the M.I.T. license. It is designed to be the best native assembler for the VIC-20 that no-money can buy.
+wAx is an open-source product, released under the M.I.T. license. It is designed to be the best native assembler for the VIC-20 that no-money can buy. I hope you enjoy it.
