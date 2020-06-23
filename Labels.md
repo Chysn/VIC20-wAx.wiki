@@ -34,7 +34,7 @@ For instructions that require one-byte operands (immediate, zeropage, and X/Y in
 125 @*     STA $0315
 130 @*     CLI
 140 @*     RTS
-145 @* -I
+145 @* -I  ; INTERRUPT SERVICE ROUTINE
 150 @*     INC -C
 155 @*     JMP $EABF
 ```
