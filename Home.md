@@ -2,6 +2,7 @@
 
 ## Table of Contents
 
+* [About wAx](https://github.com/Chysn/wAx/wiki/About-wAx)
 * [6502 Disassembler](https://github.com/Chysn/wAx/wiki/6502-Disassembler)
 * [6502 Assembler](https://github.com/Chysn/wAx/wiki/6502-Assembler)
     * [Comments](https://github.com/Chysn/wAx/wiki/6502-Assembler#comments)
