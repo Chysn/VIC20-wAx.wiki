@@ -32,4 +32,4 @@ To disable the BRK trapping system, press STOP/RESTORE. This will turn off break
 
 **Note**: Successfully updating memory with the Assembler or Hex Editor will clear the breakpoint.
 
-**Note**: Using the Memory Save tool will clear the breakpoint.
+**Note**: Using the Memory Save or Load tools will clear the breakpoint.
