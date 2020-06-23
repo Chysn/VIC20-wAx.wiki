@@ -15,7 +15,7 @@ Labels can be used before they are assigned to an address (called a "forward ref
 100 @*    LDA $912D
 110 @*    AND #%01000000
 120 @*    BEQ -2
-130 @*    JMP $EAFB
+130 @*    JMP $EABF
 140 @* -2 LDY $FA
 150 @;    etc...
 ```
