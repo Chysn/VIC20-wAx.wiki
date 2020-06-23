@@ -39,6 +39,8 @@ wAx supports both explicit and implicit syntax for accumulator mode instructions
 
 ## Entering Data
 
+For additional details, see [Memory Editor](https://github.com/Chysn/wAx/wiki/Memory-Editor).
+
 In addition to 6502 code, you may also enter program data with the @ tool. The following formats are supported:
 
 ### Text
