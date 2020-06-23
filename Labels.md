@@ -30,7 +30,7 @@ For instructions that require one-byte operands (immediate, zeropage, and X/Y in
 105 @*     SEI
 110 @*     LDA #-IL  ; LOW BYTE OF IRQ HANDLER ADDRESS
 115 @*     STA $0314
-120 @*     LDA #-IH  ; HIGH BYTE OF IRQ HANDER ADDRESS
+120 @*     LDA #-IH  ; HIGH BYTE OF IRQ HANDLER ADDRESS
 125 @*     STA $0315
 130 @*     CLI
 140 @*     RTS
