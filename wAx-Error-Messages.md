@@ -1,4 +1,4 @@
-wAx adds two additional error messages, which can occur in both direct mode and during BASIC program execution.
+wAx adds several additional BASIC error messages, which can occur in both direct mode and during BASIC program execution.
 
 ## ?ASSEMBLY ERROR
 
