@@ -2,7 +2,7 @@
 
 https://youtu.be/kdqou8TXDs0
 
-To save a block of memory to disk or tape, use:
+To save a range of memory to disk, tape, or SD, use:
 
 ```wax
 >start end+1 ["filename"]
@@ -16,7 +16,7 @@ The addresses are starting and ending addresses of a memory range. wAx will save
 
 ## Memory Load
 
-To load from tape or disk to memory, use:
+To load from disk, tape, or SD to memory, use:
 
 ```wax
 <["filename"]
