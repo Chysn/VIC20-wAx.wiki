@@ -16,7 +16,7 @@ The addresses are starting and ending addresses of a memory range. wAx will save
 
 ## Memory Load
 
-To load from memory, use:
+To load from tape or disk to memory, use:
 
 ```wax
 <["filename"]
