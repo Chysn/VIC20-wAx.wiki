@@ -8,7 +8,7 @@ where:
 
 _yr_ is the Y Register as a valid hexadecimal byte
 
-_xr_ is the C Register as a valid hexadecimal byte
+_xr_ is the X Register as a valid hexadecimal byte
 
 _ac_ is the Accumulator as a valid hexadecimal byte
 
