@@ -22,7 +22,7 @@ To clear the breakpoint, use
 !
 ```
 
-where _addr_ is a valid 16-bit hexadecimal address. Entering **!** on a line by itself clears the breakpoint (and restores the original breakpoint byte), but enables BRK trapping.
+Entering **!** on a line by itself clears the breakpoint (and restores the original breakpoint byte), but enables BRK trapping.
 
 ## Disable Breakpoint Trapping
 
