@@ -1,4 +1,4 @@
-The **.** tool disassembles only the official 6502 instructions. To view disassembly with 6502 "illegal" instructions, use
+To view disassembly with 6502 "illegal" instructions, use
 
 ```wax
 ,[addr]
@@ -6,7 +6,9 @@ The **.** tool disassembles only the official 6502 instructions. To view disasse
 
 where _addr_ is a 16-bit hexadecimal address. Other than the display of undocumented instructions, the **,** tool behaves exactly like the **.** [disassembler tool](https://github.com/Chysn/wAx/wiki/6502-Disassembler).
 
-[See here for information about these instructions](http://hitmen.c02.at/files/docs/c64/NoMoreSecrets-NMOS6510UnintendedOpcodes-20162412.pdf)
+These instructions may be entered into the assembler alongside the official 6502 instructions, with no special syntax.
+
+[See here for information about these instructions](http://hitmen.c02.at/files/docs/c64/NoMoreSecrets-NMOS6510UnintendedOpcodes-20162412.pdf) (PDF
 
 ## Supported Instructions
 
