@@ -6,6 +6,8 @@ The **.** tool disassembles only the official 6502 instructions. To view disasse
 
 where _addr_ is a 16-bit hexadecimal address. Other than the display of undocumented instructions, the **,** tool behaves exactly like the **.** [disassembler tool](https://github.com/Chysn/wAx/wiki/6502-Disassembler).
 
+[See here for information about these instructions](http://hitmen.c02.at/files/docs/c64/NoMoreSecrets-NMOS6510UnintendedOpcodes-20162412.pdf)
+
 ## Supported Instructions
 
 The following illegal opcodes are supported by wAx. These are recognized by the assembler automatically, and they are disassembled when you use the **,** tool.
