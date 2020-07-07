@@ -26,6 +26,8 @@ Entering **!** on a line by itself clears the breakpoint (and restores the origi
 
 ## Disable Breakpoint Trapping
 
+When wAx is first started, it sets the BRK interrupt so that it can trap BRK instructions and show the Register Display.
+
 To disable the BRK trapping system, press STOP/RESTORE. This will turn off breakpoint trapping, but will not clear your breakpoint. If BRK is encountered with the breakpoint trapping system off, the BRK will be handled by whatever BRK routine is set in the BRK vector ($0316/$0317), usually the hardware default $FED2.
 
 ## Additional Information
