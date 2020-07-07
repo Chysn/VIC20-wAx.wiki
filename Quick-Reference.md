@@ -30,7 +30,7 @@
 ### Register Management
 
 ```wax
-<-    ; Left-arrow, display registers
+;    ; Display registers
 ;yr [xr] [ac] [pr]
 ```
 
@@ -38,7 +38,8 @@
 
 ```wax
 <-addr ; Left-arrow
-````
+<-     ; Continue after BRK
+```
 **Note** <- means the left-pointing arrow on the VIC-20's keyboard, the one in the upper left-hand corner. 
 
 ### Breakpoint Management
