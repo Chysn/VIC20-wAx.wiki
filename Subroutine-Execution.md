@@ -14,6 +14,12 @@ Upon return from the subroutine (RTS), the BRK trap will be invoked, and the reg
 
 To view and/or edit registers before executing a subroutine, enter the left arrow on a line by itself.
 
+To continue code execution two bytes after the last BRK, enter <- on a line by itself;
+
+```wax
+<-
+```
+
 **Note:** Using <- will enable wAx's break trapping. If you wish to disable it after execution, press STOP/RESTORE.
 
 ## Differences Between <- and SYS
