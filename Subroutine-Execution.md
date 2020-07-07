@@ -30,8 +30,6 @@ SYS allows a graceful exit, while **<-** stops with a BRK and provides informati
 
 **<-** forces a BASIC program to stop, while SYS allows a BASIC program to keep going.
 
-SYS saves the post-execution register and processor status values to locations 780-783, where they can be tested after return, while **<-** displays the register, but leaves those saved register locations intact so that a test may immediately be run again.
-
 **<-** enables wAx's BRK trapping, while SYS has no impact on the state of the BRK trapping system.
 
 If you're generating unit tests with wAx in BASIC, you'll want to use SYS. If you want to immediately see the register and memory results of a subroutine, you may want to use **<-**.
