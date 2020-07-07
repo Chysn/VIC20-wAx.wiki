@@ -31,7 +31,7 @@
 
 ```wax
 ;    ; Display registers
-;yr [xr] [ac] [pr]
+;ac [xr] [yr] [pr]
 ```
 
 ### Execute Subroutine
