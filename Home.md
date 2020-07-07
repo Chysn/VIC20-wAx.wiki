@@ -18,7 +18,6 @@
 * [Memory Dump](https://github.com/Chysn/wAx/wiki/Memory-Dump)
 * [Memory Editor](https://github.com/Chysn/wAx/wiki/Memory-Editor)
 * [Register Editor](https://github.com/Chysn/wAx/wiki/Register-Editor)
-    * [Register Display](https://github.com/Chysn/wAx/wiki/Register-Display)
 * [Subroutine Execution](https://github.com/Chysn/wAx/wiki/Subroutine-Execution)
 * [Breakpoint Manager](https://github.com/Chysn/wAx/wiki/Breakpoint-Manager)
 * [Memory Save and Load](https://github.com/Chysn/wAx/wiki/Memory-Save-and-Load)
