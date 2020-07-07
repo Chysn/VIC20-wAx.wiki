@@ -11,12 +11,10 @@ To re-enable BRK trapping, use the ! wedge command (see "Breakpoint Management")
 # The Register Display
 
 ```wax
- Y__X__A__P__S__PC__
+ A__X__Y__P__S__PC__
 ;12 34 56 78 71 1808
 ```
 
-The display, from left to right, shows the Y Register, the X Register, the Accumulator, the Processor Status, the Stack Pointer, and the Program Counter at the time of the BRK.
+The display, from left to right, shows the Accumulator, the X Register, Y Register, the Processor Status, the Stack Pointer, and the Program Counter at the time of the BRK.
 
-You may see the register display by entering <- (the left-pointing arrow) on a line by itself and pressing Return (see "Subroutine Execute").
-
-You may cursor up to the display line to set the registers and the Processor Status (see "Register Setting")
+You may see the register display by entering ; on a line by itself and pressing Return. You may cursor up to the display line to set the registers and the Processor Status (see "Register Editor").
