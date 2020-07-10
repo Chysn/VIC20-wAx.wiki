@@ -3,35 +3,29 @@ https://youtu.be/OpsAa4LsbCs
 To execute a subroutine, first set your memory conditions with the Memory Editor, and your register conditions with the Register Editor, then execute the subroutine with
 
 ```wax
-<-addr
+← addr
 ```
-
-_Here, <- means the left-pointing arrow on the VIC-20's keyboard_
 
 where _addr_ is a valid 16-bit hexadecimal address.
 
-Upon return from the subroutine (RTS), the BRK trap will be invoked, and the register display will be shown.
+Upon return from the subroutine with RTS, the register display will be shown.
 
-To view and/or edit registers before executing a subroutine, enter the left arrow on a line by itself.
-
-To continue code execution two bytes after the last BRK, enter <- on a line by itself;
+If the code hits BRK instead of RTS, BRK will appear above the register display. In this case, you may continue code execution two bytes after the BRK with
 
 ```wax
-<-
+←
 ```
 
-**Note:** Using <- will enable wAx's break trapping. If you wish to disable it after execution, press STOP/RESTORE.
+**Note**: Use caution when using ← when the subroutine returns with RTS. A proper return address may not be on the stack, and the result is undefined.
 
 ## Differences Between <- and SYS
 
-**<-** is designed to behave like you added a breakpoint to the RTS of a subroutine, without having to explicitly set the breakpoint. SYS behaves like SYS.
+← is designed to behave like you added a breakpoint to the RTS of a subroutine, without having to explicitly set the breakpoint. SYS behaves like SYS.
 
-SYS allows a graceful exit, while **<-** stops with a BRK and provides information on return from the Register display.
+SYS allows a graceful exit, while ← shows the register display
 
-**<-** forces a BASIC program to stop, while SYS allows a BASIC program to keep going.
+← enables wAx's BRK trapping, while SYS has no impact on the state of the BRK trapping system.
 
-**<-** enables wAx's BRK trapping, while SYS has no impact on the state of the BRK trapping system.
+If you're generating unit tests with wAx in BASIC, you'll want to use SYS. If you want to immediately see the register and memory results of a subroutine, you may want to use ←.
 
-If you're generating unit tests with wAx in BASIC, you'll want to use SYS. If you want to immediately see the register and memory results of a subroutine, you may want to use **<-**.
-
-SYS takes a decimal literal or variable address, while **<-** takes a hexadecimal address literal.
+SYS takes a decimal literal or variable address, while ← takes a hexadecimal address literal.
