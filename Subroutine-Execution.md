@@ -18,7 +18,7 @@ If the code hits BRK instead of RTS, BRK will appear above the register display.
 
 **Note**: Use caution when using ← when the subroutine returns with RTS. A proper return address may not be on the stack, and the result is undefined.
 
-## Differences Between <- and SYS
+## Differences Between ← and SYS
 
 ← is designed to behave like you added a breakpoint to the RTS of a subroutine, without having to explicitly set the breakpoint. SYS behaves like SYS.
 
