@@ -22,7 +22,7 @@ If the code hits BRK instead of RTS, BRK will appear above the register display.
 
 ← is designed to behave like you added a breakpoint to the RTS of a subroutine, without having to explicitly set the breakpoint. SYS behaves like SYS.
 
-SYS allows a graceful exit, while ← shows the register display
+SYS allows a graceful exit, while ← shows the register display.
 
 ← enables wAx's BRK trapping, while SYS has no impact on the state of the BRK trapping system.
 
