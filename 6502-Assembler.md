@@ -12,7 +12,7 @@ wAx will assemble the instruction at the specified address. If the instruction w
 
 ## Comments
 
-wAx stops parsing text after a semicolon, so everything after a semicolon is a comment. One exception is that the label sigil (the minus sign) is applied prior to parsing, so this should not be used in comments.
+wAx stops parsing text after a semicolon, so everything after a semicolon is a comment.
 
 ```wax
 @1800 AND #$01 ; MASK BIT 0
