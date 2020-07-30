@@ -40,7 +40,7 @@
 
 # Assembling wAx
 
-The wAx source code targets the xa cross assembler (https://www.floodgap.com/retrotech/xa/). Various degrees of modifications may need to be performed to target other assemblers, especially with respect to label redefinition syntax (-loop), data (.byte, etc) pseudo-ops, and sometimes (more annoyingly) case for text data.
+The wAx source code targets the xa cross assembler (https://www.floodgap.com/retrotech/xa/). Various degrees of modifications may need to be performed to target other assemblers, especially with respect to label redefinition syntax (-loop), data pseudo-ops (.byte, etc), and sometimes (more annoyingly) case for text data.
 
 To assemble wAx, use the following command (Linux and macOS):
 
