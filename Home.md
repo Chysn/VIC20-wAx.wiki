@@ -38,7 +38,21 @@
 * [Appendix B: wAx Memory Usage](https://github.com/Chysn/wAx/wiki/wAx-Memory-Usage)
 * [Appendix C: Quick Reference](https://github.com/Chysn/wAx/wiki/Quick-Reference)
 
-Please see the Wiki page for each tool for specific instructions.
+# Assembling wAx
+
+The wAx source code targets the xa cross assembler (https://www.floodgap.com/retrotech/xa/). Various degrees of modifications may need to be performed to target other assemblers. To assemble wAx, use the following command (Linux and macOS):
+
+```wAx
+xa -o wax4k.bin ~/wAx/src/wax4k.asm
+```
+
+Then, to add a location header for loading on a VIC-20, use the following command (Linux and macOS):
+
+```wAx
+printf "\x00\x60" | cat - wax4k.bin > wax4k
+```
+
+Then, transfer the file to your favorite VIC-20 storage medium and LOAD "WAX4K",device,1
 
 # Starting wAx
 
