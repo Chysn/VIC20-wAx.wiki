@@ -30,7 +30,7 @@
 * [Assertion Tester](https://github.com/Chysn/wAx/wiki/Assertion-Tester)
 * [Numeric Conversion](https://github.com/Chysn/wAx/wiki/Numeric-Conversion)
 * [Change BASIC Stage](https://github.com/Chysn/wAx/wiki/Change-BASIC-Stage)
-* [User Tool](https://github.com/Chysn/wAx/wiki/User-Tool)
+* [User Tool](https://github.com/Chysn/wAx/wiki/User-Plug-In)
 
 ## Appendices
 
