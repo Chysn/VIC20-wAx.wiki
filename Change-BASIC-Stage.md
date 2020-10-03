@@ -3,21 +3,19 @@ wAx contains a tool that lets you allocate memory to one or more BASIC "stages,"
 To change to another BASIC stage, use
 
 ```wax
-^ start-page [end-page] [NEW]
+↑ start-page [end-page] [NEW]
 ```
-
-Here, ^ means the up-pointing arrow on the VIC-20's keyboard
 
 where _start-page_ and _end-page_ are valid 8-bit hexadecimal numbers. They represent the start and end of BASIC memory on page boundaries. If _end-page_ is omitted (or if it is lower than the start page), then the end page will be 3.5K after the start page. For example
 
 ```wax
-^ 10
+↑ 10
 ```
 
 will reset the stage back to the default of an unexpanded VIC-20. If you provide _page-end_, the stage will end at the specified page. For example
 
 ```wax
-^ A0 A2 NEW
+↑ A0 A2 NEW
 ```
 
 will create a new 512-byte BASIC stage at $a000.
