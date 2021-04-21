@@ -26,7 +26,7 @@ Where _filename_ is a quoted string of up to 19 characters in length. The _filen
 
 The specified program will be loaded into memory using the program's two-byte header. If you loaded from disk, the start and end addresses of the program will be displayed.
 
-**Note**: Memory Load will clear your breakpoint before saving.
+**Note**: Memory Load will clear your breakpoint before starting.
 
 ## Selecting the Device
 
