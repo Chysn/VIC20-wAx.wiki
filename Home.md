@@ -1,3 +1,5 @@
+_This is the wiki for the original wAx. For the wAx2 wiki, please see https://github.com/Chysn/VIC20-wAx2/wiki_
+
 **Video Manual**: https://www.youtube.com/playlist?list=PLC5d4vp670Nu-dw8KbIhtJjpz7Y0RTM89
 
 ## Table of Contents
