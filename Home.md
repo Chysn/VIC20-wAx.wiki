@@ -1,4 +1,4 @@
-_This is the wiki for the original wAx. If you have **wAx2** or **wAxpander**, please see https://github.com/Chysn/VIC20-wAx2/wiki_
+# _This is the wiki for the original wAx. If you have **wAx2** or **wAxpander**, please see https://github.com/Chysn/VIC20-wAx2/wiki_
 
 **Video Manual**: https://www.youtube.com/playlist?list=PLC5d4vp670Nu-dw8KbIhtJjpz7Y0RTM89
 
